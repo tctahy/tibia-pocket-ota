@@ -1,9 +1,9 @@
 {
-  "fw_version": "3.1.3",
-  "fw_build": 126,
-  "fw_size": 1846848,
-  "fw_sha256": "35723355dbfdf8e017ec48967f19b478f3cbf3943c74406ca25c04c91d60af7b",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.3/TibiaPocket.ino.bin",
+  "fw_version": "3.1.4",
+  "fw_build": 127,
+  "fw_size": 1848608,
+  "fw_sha256": "7751d83ac945884e542c6574a6ddbad72366dc0a2a21f33c43d1f5ccf62b8f93",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.4/TibiaPocket.ino.bin",
   "sprites_version": "2",
   "sprites_build": 2,
   "sprites_size": 80639279,
@@ -13,5 +13,5 @@
   "sprites_patch_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/sprites_v1_to_v2.pat",
   "sprites_patch_size": 2952,
   "sprites_patch_sha256": "66e4e85596797032c356f0cd727a9dc58793038c0877a799f6f606c73a755f47",
-  "notes": "v3.1.3: automatic clock sync over Wi-Fi (NTP sets the hardware clock) with LAST BACKUP and death log times shown in US Eastern Time (EST/EDT); UI THEME adds NONE for the classic v3.1.1 look; Town Hub HUNT button renamed HUNT/QUESTS with 2 tabs [ACTIVE] [QUESTS]; Idle stays under SKILLS/IDLE and the old top-right IDLE side button is removed. Sprites unchanged (v2)."
+  "notes": "v3.1.4: round-bezel edge-button and spacing audit (edge buttons moved inward, more breathing room between buttons, tabs and slots); BAG & EQUIPMENT 3x3 backpack grid centered in its frame with neutral dark item slots; text centered horizontally and vertically on all buttons and info boxes; about 2.9x faster BAG & EQUIPMENT and 1.5x faster Town Hub rendering. Coming from v3.1.2 you also get v3.1.3: automatic NTP clock sync with US Eastern Time, UI THEME: NONE classic look, and the HUNT/QUESTS 2-tab layout [ACTIVE] [QUESTS]. Sprites unchanged (v2)."
 }
