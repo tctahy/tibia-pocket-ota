@@ -1,9 +1,9 @@
 {
-  "fw_version": "3.1.1",
-  "fw_build": 124,
-  "fw_size": 1817760,
-  "fw_sha256": "18ae7651803e3c5af7e00c8318e714ab67436cbcd66fd5580b2fd92aa05a66db",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/TibiaPocket.ino.bin",
+  "fw_version": "3.1.2",
+  "fw_build": 125,
+  "fw_size": 1840176,
+  "fw_sha256": "05b240a2d03e154acdcd0b88ba8d9a17b906e1d0b9cff15823f62879f8ab5988",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.2/TibiaPocket.ino.bin",
   "sprites_version": "2",
   "sprites_build": 2,
   "sprites_size": 80639279,
@@ -13,5 +13,5 @@
   "sprites_patch_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/sprites_v1_to_v2.pat",
   "sprites_patch_size": 2952,
   "sprites_patch_sha256": "66e4e85596797032c356f0cd727a9dc58793038c0877a799f6f606c73a755f47",
-  "notes": "v3.1.1 + Sprites v2 via TPP1 delta patch (Brown Mushroom) for devices on sprites v1; full sprites32.bin kept as fallback."
+  "notes": "v3.1.2: Style 1 ornate gilded filigree UI with 4 themes in OPTIONS; merged HUNT/QUESTS screen; Lifetime Stats in OPTIONS; original 3-step death animation; unified hunt and training parry combat; Classic Tibia slow-burn economy; faster zero-cache Releases OTA, Safe Mode recovery, and automatic microSD save backups. Sprites unchanged (v2)."
 }
