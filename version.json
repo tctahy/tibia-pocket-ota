@@ -1,13 +1,13 @@
 {
   "fw_version": "3.1.1",
   "fw_build": 124,
-  "fw_size": 1813712,
-  "fw_sha256": "c74e90fec15034aa8948585274bddce0f7fb3c35c1d3e17e8b2196e373cdd753",
+  "fw_size": 1817760,
+  "fw_sha256": "18ae7651803e3c5af7e00c8318e714ab67436cbcd66fd5580b2fd92aa05a66db",
   "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/TibiaPocket.ino.bin",
-  "sprites_version": "2",
-  "sprites_build": 2,
+  "sprites_version": "1",
+  "sprites_build": 1,
   "sprites_size": 80639279,
-  "sprites_sha256": "cd9dea3dbb35c66c920178f8eb26d8f64670e8b6b9e35d576fb785a9409544af",
+  "sprites_sha256": "68f130b4485714ed373be1b78e3eb0ce017af6e6cb4433f4ac73ba50a223097f",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/sprites32.bin",
-  "notes": "v3.1.1 Wi-Fi OTA test: version badge, character name on Stats header, upgraded Brown Mushroom sprite, full-width Idle Pool bar with FULL IN recharge time, raised BEGIN buttons on idle hunt rows and confirm."
+  "notes": "v3.1.1 firmware-only: fast Wi-Fi downloader, TPP1 delta sprite patcher, CHECK UPDATES / INSTALL flow, sprites missing banner hidden during updates."
 }
