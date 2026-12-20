@@ -1,9 +1,9 @@
 {
-  "fw_version": "3.1.5",
-  "fw_build": 128,
-  "fw_size": 1849760,
-  "fw_sha256": "9df7b22c6fc8c8b2c4090db08428eba862fda9f1eabc69c8834a5dc07498c245",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.5/TibiaPocket.ino.bin",
+  "fw_version": "3.1.6",
+  "fw_build": 129,
+  "fw_size": 1855504,
+  "fw_sha256": "0f14e40a45cc1b66a17c87437560e0b4e1703e824ea14d46c60e1137397331d4",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.6/TibiaPocket.ino.bin",
   "sprites_version": "2",
   "sprites_build": 2,
   "sprites_size": 80639279,
@@ -13,5 +13,5 @@
   "sprites_patch_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/sprites_v1_to_v2.pat",
   "sprites_patch_size": 2952,
   "sprites_patch_sha256": "66e4e85596797032c356f0cd727a9dc58793038c0877a799f6f606c73a755f47",
-  "notes": "v3.1.5: Idle Hunt and Offline Training now keep ticking until you log into that character with PLAY on Character Select (powering on, checking UPDATE or playing another character no longer settles them); Character Select shows gold IDLE HUNT and cyan IDLE TRAIN badges on idling characters; STAMINA bar text centered inside its box on SKILLS/IDLE; SOUND: OFF no longer touches the pill border; System Update CHECK UPDATES button and top backup box text now fit cleanly. Sprites unchanged (v2)."
+  "notes": "v3.1.6: Active Training target lock; tactile reactive buttons; snappier popups and Depot deposit; side-by-side REPLAY / LEAVE buttons on Hunt Summary; authentic OG Tibia two-stage subtractive monster Defense + Armor; SKILLS bar padding; Title screen shows the live v3.1.6 version; battery clearance and 12-hour local clock on Town Hub plus an auto/manual TIME ZONE picker (RTC and idle timers stay pure UTC); STATS Time Played and Time Idle counters; Troll family sprite remakes (Troll, Swamp Troll, Frost Troll, Island Troll; copy the new sprites32.bin from Google Drive to the microSD root); Idle Hunt XP/H and GP/H sort; SELECT OUTFIT fixed flat palette and PRIMARY padding; Power Button quick-press shortcut; Town Hub, OPTIONS and STATS header spacing fixed. Wi-Fi update installs firmware only; sprites stay at v2 over OTA."
 }
