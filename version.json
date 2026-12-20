@@ -1,0 +1,13 @@
+{
+  "fw_version": "3.1.1",
+  "fw_build": 124,
+  "fw_size": 1813712,
+  "fw_sha256": "c74e90fec15034aa8948585274bddce0f7fb3c35c1d3e17e8b2196e373cdd753",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/TibiaPocket.ino.bin",
+  "sprites_version": "2",
+  "sprites_build": 2,
+  "sprites_size": 80639279,
+  "sprites_sha256": "cd9dea3dbb35c66c920178f8eb26d8f64670e8b6b9e35d576fb785a9409544af",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/sprites32.bin",
+  "notes": "v3.1.1 Wi-Fi OTA test: version badge, character name on Stats header, upgraded Brown Mushroom sprite, full-width Idle Pool bar with FULL IN recharge time, raised BEGIN buttons on idle hunt rows and confirm."
+}
