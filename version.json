@@ -4,14 +4,14 @@
   "fw_size": 1855504,
   "fw_sha256": "0f14e40a45cc1b66a17c87437560e0b4e1703e824ea14d46c60e1137397331d4",
   "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.6/TibiaPocket.ino.bin",
-  "sprites_version": "2",
-  "sprites_build": 2,
+  "sprites_version": "3",
+  "sprites_build": 3,
   "sprites_size": 80639279,
-  "sprites_sha256": "cd9dea3dbb35c66c920178f8eb26d8f64670e8b6b9e35d576fb785a9409544af",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/sprites32.bin",
-  "sprites_patch_from": 1,
-  "sprites_patch_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.1/sprites_v1_to_v2.pat",
-  "sprites_patch_size": 2952,
-  "sprites_patch_sha256": "66e4e85596797032c356f0cd727a9dc58793038c0877a799f6f606c73a755f47",
-  "notes": "v3.1.6: Active Training target lock; tactile reactive buttons; snappier popups and Depot deposit; side-by-side REPLAY / LEAVE buttons on Hunt Summary; authentic OG Tibia two-stage subtractive monster Defense + Armor; SKILLS bar padding; Title screen shows the live v3.1.6 version; battery clearance and 12-hour local clock on Town Hub plus an auto/manual TIME ZONE picker (RTC and idle timers stay pure UTC); STATS Time Played and Time Idle counters; Troll family sprite remakes (Troll, Swamp Troll, Frost Troll, Island Troll; copy the new sprites32.bin from Google Drive to the microSD root); Idle Hunt XP/H and GP/H sort; SELECT OUTFIT fixed flat palette and PRIMARY padding; Power Button quick-press shortcut; Town Hub, OPTIONS and STATS header spacing fixed. Wi-Fi update installs firmware only; sprites stay at v2 over OTA."
+  "sprites_sha256": "69a26df10e01994b1393b87d6141c7db616bcbf678cb10a76fe556bb568e6f02",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.6/sprites32.bin",
+  "sprites_patch_from": 2,
+  "sprites_patch_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.1.6/sprites_v2_to_v3.pat",
+  "sprites_patch_size": 44171,
+  "sprites_patch_sha256": "586c489c0446dcc6b4fd2a15ebd3525991c991bba7e99d1a73fb035dd3cc929f",
+  "notes": "v3.1.6: Active Training target lock; tactile reactive buttons; snappier popups and Depot deposit; side-by-side REPLAY / LEAVE buttons on Hunt Summary; authentic OG Tibia two-stage subtractive monster Defense + Armor; SKILLS bar padding; Title screen shows the live v3.1.6 version; battery clearance and 12-hour local clock on Town Hub plus an auto/manual TIME ZONE picker (RTC and idle timers stay pure UTC); STATS Time Played and Time Idle counters; Troll family sprite remakes (Swamp Troll, Frost Troll, Island Troll); Idle Hunt XP/H and GP/H sort; SELECT OUTFIT fixed flat palette and PRIMARY padding; Power Button quick-press shortcut; Town Hub, OPTIONS and STATS header spacing fixed. Sprites v3: Troll family sprites (Swamp Troll, Frost Troll, Island Troll) delivered over Wi-Fi via a 44 KB TPP1 delta patch for devices on sprites v2; full sprites32.bin kept as fallback."
 }
