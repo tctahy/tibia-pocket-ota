@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.2.0",
-  "fw_build": 130,
-  "fw_size": 1875888,
-  "fw_sha256": "a02eac733277a057e4a843d0007a3fa57d881a32f1031685a32354d0baaa0ff7",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.2.0/TibiaPocket.ino.bin",
+  "fw_version": "3.2.1",
+  "fw_build": 131,
+  "fw_size": 1876784,
+  "fw_sha256": "9e5d6b701e756fe82fd91de72baca1bbaf3dbbb2860e874cb8c8088aa5de891f",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.2.1/TibiaPocket.ino.bin",
   "sprites_version": "4",
   "sprites_build": 4,
   "sprites_size": 101254222,
   "sprites_sha256": "c601114bde08eb816c4e8ae0cefd32248d07409da4faf6ec0cc8a0776abea77d",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.2.0/sprites32.bin",
-  "notes": "v3.2.0: Cyclopedia SUPPLIES tab (runes, potions, food, tools) with detail cards showing Fed Timer, effects, Sold in and Dropped by; Character Select rows open a character popup with PLAY / RENAME / DELETE / CANCEL (bottom PLAY and row DEL removed); overhead nameplate anchored to the hero; CURE POISON button with Antidote Potion; creature BESTIARY tab; new sprites (Rabbit, Deer, Snake, Brown Mushroom and more) in sprites32.bin v4."
+  "notes": "v3.2.1 hotfix: poison now ticks damage every 4 seconds on the real OG timer in combat and in town, with floating green damage numbers in Combat and Town Hub; every Temple (Rookgaard Cipfried, Rest at Hearth and all Mainland temples) cures all negative status effects; charging lightning bolt on the top battery icon when plugged in; Cyclopedia creature and boss popups get bigger INFO / BESTIARY tab buttons that respond to taps. Firmware-only update (sprites_build 4 unchanged)."
 }
