@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.4.1",
-  "fw_build": 138,
-  "fw_size": 1950848,
-  "fw_sha256": "177767e07c2398bc52ee3219fb1960db96cda9dafb27e3a1d566a88ed28988e0",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.1/TibiaPocket.ino.bin",
+  "fw_version": "3.4.2",
+  "fw_build": 139,
+  "fw_size": 1951696,
+  "fw_sha256": "31eae6067cf2e2479b6ef4161bda7e8f054207019520b527a4e2b0d064de2b1d",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.2/TibiaPocket.ino.bin",
   "sprites_version": "7",
   "sprites_build": 7,
   "sprites_size": 102505609,
   "sprites_sha256": "20f44b1ab9942e468be4ac03feda21b6cb29ef6e5e65a72daab571c0fff96c08",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.0/sprites32.bin",
-  "notes": "v3.4.1 (build 138, sprites_build 7): Firmware-only hotfix that adds /ota_log.txt update diagnostics on the microSD card. Includes everything from v3.4.0. Sprite pack unchanged."
+  "notes": "v3.4.2: permanent PSRAM/DRAM fix for TLS -32512 during Wi-Fi OTA (freed 105.5 KB internal DRAM, delayed SD open until after HTTPS 200 OK)"
 }
