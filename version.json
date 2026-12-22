@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.5.0",
-  "fw_build": 140,
+  "fw_version": "3.5.1",
+  "fw_build": 141,
   "fw_size": 1988096,
-  "fw_sha256": "4651f208d56938dede481ac984c4b0604973677cde7047f0294198df4e06d213",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/TibiaPocket.ino.bin",
+  "fw_sha256": "69f086792c94cec5347987ab5b1435f0d09a640c1f69232237a1a9e44c8bfb73",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.1/TibiaPocket.ino.bin",
   "sprites_version": "8",
   "sprites_build": 8,
   "sprites_size": 102561370,
   "sprites_sha256": "959a535b1db820825757ca7481df4060f4794a7045f309d8ff4d940073fb716e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/sprites32.bin",
-  "notes": "v3.5.0: Crucible rework with Safe Death, tabbed BAR 1 / BAR 2 hotkey box, Lock Item, 2.5s Power Off popup, no screen dim in battles, 11-town Lv 1 food hunts, new critter/Egg/Carrot art (sprites_build 8)"
+  "notes": "v3.5.1: hotfix, skill label spacing on Live Skills and Skills/Idle Train screens, Ultimate Healing Rune now 100 gp each (sprites_build 8 unchanged)"
 }
