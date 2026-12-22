@@ -1,13 +1,13 @@
 {
   "fw_version": "3.3.0",
-  "fw_build": 134,
-  "fw_size": 1900320,
-  "fw_sha256": "3ce07eb17bf37876f77755fd4a5e35f6e23985de61a85e4515b9e900b0376afe",
+  "fw_build": 135,
+  "fw_size": 1911280,
+  "fw_sha256": "81fdd5f4f6a827c879404239a67ad146efc3b92afaf552669258e15ec49c139b",
   "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.3.0/TibiaPocket.ino.bin",
   "sprites_version": "6",
   "sprites_build": 6,
   "sprites_size": 102505659,
   "sprites_sha256": "d6bc370392bdabaaa540ba5e0bfeb6b29f66eb782ed589d2ebcddc157b46f484",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.3.0/sprites32.bin",
-  "notes": "v3.3.0 (build 134): The top enemy plaque shows the monster name alone, and the creature and room counts (4/5 R1/6, or 1/2 W5 in the Crucible) sit centered 2px below the enemy HP bar, evenly spaced on a slim dark pill, drawn after the sprites so tall creatures never cover them. The Combat message bar and the LEVEL UP box moved to the floor strip below the fighters' feet, so they no longer cover the enemy HP bar or the counts. While poisoned, CURE POISON moves left and the message bar sits beside it. The POISON FIELD! / FIRE FIELD! quest badge moved below the counts. sprites32.bin is unchanged. Build 133: The 4 Combat side buttons are now stacked below the HP and MP boxes, all the same 76x30 size: Hotkeys and Bag on the top row, Autocast and Eat on the bottom row. All 4 labels use the crisp native 13px font, and all 4 have the same 2px touch padding. The Combat hotkey button is labeled Hotkeys, and Auto-Weave is renamed Autocast (green when ON, dark when OFF). Guides, Cyclopedia and the toggle messages now say Autocast and Hotkeys. Earlier in v3.3.0: Combat hotkey button is now labeled H-Keys. New Obsidian & Ember Iron enemy banner with the monster name only. Creature count and room count sit below the HP bar (creature count first, room count second). Crucible shows the creature count and wave. Combat side buttons split around the HP and MP boxes: H-Keys and BAG above, W:ON and EAT below. HP and MP boxes stay at the same spot as the Town Hub. Longer hunts: 5 to 8 rooms, 5 to 7 creatures per room fought one at a time, boss last in boss rooms. The Crucible has 24 risk/reward Boons. New characters start as Citizen with classic colors, all 5 core outfits unlocked. New Plate Armor and tone-matched Plate Legs, approved outfit dye masks, and the 4 locked backdrops in sprites32.bin. Guides, Cyclopedia and hunt info updated for the new hunt lengths and Crucible supplies."
+  "notes": "v3.3.0 (build 135): Town Hub Panel 6 with centered icons behind dark-outlined labels on all 12 buttons, 60% glass fill, gold HUNT/QUESTS, crimson CRUCIBLE, sky-blue TEMPLE with a radiant golden holy ankh. CRUCIBLE and CYCLOPEDIA swapped places; the Cyclopedia is now PEDIA in the tool row. HP and MP boxes are both 68x50 and equally spaced from their curved bars. Quick taps missed while a screen was drawing are fixed by a 6 ms background touch sampler. Touch audit fixes in the Shop buy popup, Cyclopedia filters, Depot tabs, Hotkeys, quest cutscene and name keyboard. Build 134 count and message fixes kept. sprites32.bin is unchanged."
 }
