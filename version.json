@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.3.0",
-  "fw_build": 136,
-  "fw_size": 1911360,
-  "fw_sha256": "498a544bc033fdd4294b0d1e1335b8cea60bc9c534b0065da6befb7a5d816402",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.3.0/TibiaPocket.ino.bin",
-  "sprites_version": "6",
-  "sprites_build": 6,
-  "sprites_size": 102505659,
-  "sprites_sha256": "d6bc370392bdabaaa540ba5e0bfeb6b29f66eb782ed589d2ebcddc157b46f484",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.3.0/sprites32.bin",
-  "notes": "v3.3.0 (build 136): Town Hub top header box fixed, no more bright blue-purple wash; it now uses the clean 60% glass fill matched to the active UI theme, with solid gold borders and text. Mainland saves no longer show the Rookgaard greeting after a boot or flash; they show Welcome to <Town>! instead. All build 135 Panel 6, HP/MP and touch fixes kept. sprites32.bin is unchanged."
+  "fw_version": "3.4.0",
+  "fw_build": 137,
+  "fw_size": 1935232,
+  "fw_sha256": "5bf653d88b439eba37e92b9263f755c6669e2222d4eb803b90f92e47c812eb80",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.0/TibiaPocket.ino.bin",
+  "sprites_version": "7",
+  "sprites_build": 7,
+  "sprites_size": 102505609,
+  "sprites_sha256": "20f44b1ab9942e468be4ac03feda21b6cb29ef6e5e65a72daab571c0fff96c08",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.0/sprites32.bin",
+  "notes": "v3.4.0 (build 137, sprites_build 7): Real Tibia 8.0 monster armor and defense, bows and spears skip monster Defense, bigger monster attack kits and 8.0 yells, difficulty-scaled monster self-heals, Green Stamina 1h 30m, more reliable Wi-Fi updates, new XP box and gold XP arc, bigger bottom buttons, SCRN OFF fix, level-based Travel creatures, Crucible reward sprites, centered Blank Runes box on Manasitting, 4 Pedia vocation guides, new DEPOT icon, Minotaur Archer and Guard art fixes, War Wolf 145%, new Crucible arena and redone Thais Manasitting, Ferumbras and Ab'Dendriel backdrops."
 }
