@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.2.1",
-  "fw_build": 131,
-  "fw_size": 1876784,
-  "fw_sha256": "9e5d6b701e756fe82fd91de72baca1bbaf3dbbb2860e874cb8c8088aa5de891f",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.2.1/TibiaPocket.ino.bin",
-  "sprites_version": "4",
-  "sprites_build": 4,
-  "sprites_size": 101254222,
-  "sprites_sha256": "c601114bde08eb816c4e8ae0cefd32248d07409da4faf6ec0cc8a0776abea77d",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.2.0/sprites32.bin",
-  "notes": "v3.2.1 hotfix: poison now ticks damage every 4 seconds on the real OG timer in combat and in town, with floating green damage numbers in Combat and Town Hub; every Temple (Rookgaard Cipfried, Rest at Hearth and all Mainland temples) cures all negative status effects; charging lightning bolt on the top battery icon when plugged in; Cyclopedia creature and boss popups get bigger INFO / BESTIARY tab buttons that respond to taps. Firmware-only update (sprites_build 4 unchanged)."
+  "fw_version": "3.3.0",
+  "fw_build": 132,
+  "fw_size": 1900000,
+  "fw_sha256": "98d7f2a62d5a12215bd743d5f890964ab24ed0929e0a08a286457bfbd9a28795",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.3.0/TibiaPocket.ino.bin",
+  "sprites_version": "6",
+  "sprites_build": 6,
+  "sprites_size": 102505659,
+  "sprites_sha256": "d6bc370392bdabaaa540ba5e0bfeb6b29f66eb782ed589d2ebcddc157b46f484",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.3.0/sprites32.bin",
+  "notes": "v3.3.0: Combat hotkey button is now labeled H-Keys. New Obsidian & Ember Iron enemy banner with the monster name only. Creature count and room count sit below the HP bar (creature count first, room count second). Crucible shows the creature count and wave. Combat side buttons split around the HP and MP boxes: H-Keys and BAG above, W:ON and EAT below. HP and MP boxes stay at the same spot as the Town Hub. Longer hunts: 5 to 8 rooms, 5 to 7 creatures per room fought one at a time, boss last in boss rooms. The Crucible has 24 risk/reward Boons. New characters start as Citizen with classic colors, all 5 core outfits unlocked. New Plate Armor and tone-matched Plate Legs, approved outfit dye masks, and the 4 locked backdrops in sprites32.bin. Guides, Cyclopedia and hunt info updated for the new hunt lengths and Crucible supplies."
 }
