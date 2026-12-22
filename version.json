@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.4.0",
-  "fw_build": 137,
-  "fw_size": 1935232,
-  "fw_sha256": "5bf653d88b439eba37e92b9263f755c6669e2222d4eb803b90f92e47c812eb80",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.0/TibiaPocket.ino.bin",
+  "fw_version": "3.4.1",
+  "fw_build": 138,
+  "fw_size": 1950848,
+  "fw_sha256": "177767e07c2398bc52ee3219fb1960db96cda9dafb27e3a1d566a88ed28988e0",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.1/TibiaPocket.ino.bin",
   "sprites_version": "7",
   "sprites_build": 7,
   "sprites_size": 102505609,
   "sprites_sha256": "20f44b1ab9942e468be4ac03feda21b6cb29ef6e5e65a72daab571c0fff96c08",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.0/sprites32.bin",
-  "notes": "v3.4.0 (build 137, sprites_build 7): Real Tibia 8.0 monster armor and defense, bows and spears skip monster Defense, bigger monster attack kits and 8.0 yells, difficulty-scaled monster self-heals, Green Stamina 1h 30m, more reliable Wi-Fi updates, new XP box and gold XP arc, bigger bottom buttons, SCRN OFF fix, level-based Travel creatures, Crucible reward sprites, centered Blank Runes box on Manasitting, 4 Pedia vocation guides, new DEPOT icon, Minotaur Archer and Guard art fixes, War Wolf 145%, new Crucible arena and redone Thais Manasitting, Ferumbras and Ab'Dendriel backdrops."
+  "notes": "v3.4.1 (build 138, sprites_build 7): Firmware-only hotfix that adds /ota_log.txt update diagnostics on the microSD card. Includes everything from v3.4.0. Sprite pack unchanged."
 }
