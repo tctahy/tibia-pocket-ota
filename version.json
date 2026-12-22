@@ -1,8 +1,8 @@
 {
   "fw_version": "3.3.0",
   "fw_build": 132,
-  "fw_size": 1900000,
-  "fw_sha256": "98d7f2a62d5a12215bd743d5f890964ab24ed0929e0a08a286457bfbd9a28795",
+  "fw_size": 1900896,
+  "fw_sha256": "4b9020de8f6cd1d8bbb5db3bb254c4ac40e25b258f762f8e77051de80aecc47e",
   "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.3.0/TibiaPocket.ino.bin",
   "sprites_version": "6",
   "sprites_build": 6,
