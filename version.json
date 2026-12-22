@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.4.2",
-  "fw_build": 139,
-  "fw_size": 1951696,
-  "fw_sha256": "31eae6067cf2e2479b6ef4161bda7e8f054207019520b527a4e2b0d064de2b1d",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.2/TibiaPocket.ino.bin",
-  "sprites_version": "7",
-  "sprites_build": 7,
-  "sprites_size": 102505609,
-  "sprites_sha256": "20f44b1ab9942e468be4ac03feda21b6cb29ef6e5e65a72daab571c0fff96c08",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.4.0/sprites32.bin",
-  "notes": "v3.4.2: permanent PSRAM/DRAM fix for TLS -32512 during Wi-Fi OTA (freed 105.5 KB internal DRAM, delayed SD open until after HTTPS 200 OK)"
+  "fw_version": "3.5.0",
+  "fw_build": 140,
+  "fw_size": 1988096,
+  "fw_sha256": "4651f208d56938dede481ac984c4b0604973677cde7047f0294198df4e06d213",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/TibiaPocket.ino.bin",
+  "sprites_version": "8",
+  "sprites_build": 8,
+  "sprites_size": 102561370,
+  "sprites_sha256": "959a535b1db820825757ca7481df4060f4794a7045f309d8ff4d940073fb716e",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/sprites32.bin",
+  "notes": "v3.5.0: Crucible rework with Safe Death, tabbed BAR 1 / BAR 2 hotkey box, Lock Item, 2.5s Power Off popup, no screen dim in battles, 11-town Lv 1 food hunts, new critter/Egg/Carrot art (sprites_build 8)"
 }
