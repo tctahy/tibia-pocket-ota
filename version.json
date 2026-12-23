@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.5.3",
-  "fw_build": 143,
-  "fw_size": 2033984,
-  "fw_sha256": "4f7c1e497dc58909ee86e7d6be0a7c75dcca2d968ace84f4593b19ccc226f712",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.3/TibiaPocket.ino.bin",
+  "fw_version": "3.6.0",
+  "fw_build": 144,
+  "fw_size": 2037200,
+  "fw_sha256": "6c70d83cf231b2a3521e0e971379d3e9f721777d375c8ed846dd9141b28f14c0",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.0/TibiaPocket.ino.bin",
   "sprites_version": "8",
   "sprites_build": 8,
   "sprites_size": 102561370,
   "sprites_sha256": "959a535b1db820825757ca7481df4060f4794a7045f309d8ff4d940073fb716e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/sprites32.bin",
-  "notes": "v3.5.3: hotfix, lock and unlock equipped gear directly from the Equipment popup (weapon, helmet, armor, legs, boots, shield, ring, amulet) and lock or unlock items directly in the Depot popups, with locks kept across Bag, Depot and Equipment (sprites_build 8 unchanged)"
+  "notes": "v3.6.0: rarity borders and tinted loot banners, 14 repriced runes (7 retired), UH scales with Level and ML, Health Potion 35 gp, classic 10% equipped death drop, 2h Green Stamina, Bestiary T1 +5% XP, hunt level and boss fixes, grounding and popup fixes (sprites_build 8 unchanged)"
 }
