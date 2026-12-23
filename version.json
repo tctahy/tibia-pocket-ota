@@ -1,13 +1,13 @@
 {
   "fw_version": "3.6.2",
-  "fw_build": 146,
-  "fw_size": 2060048,
-  "fw_sha256": "ab60604b2531a8069f665a25406988623d19e61c646eeacaaf657e5e813e7988",
+  "fw_build": 147,
+  "fw_size": 2070624,
+  "fw_sha256": "c7686d43f8c1090e1f35aca256e93dc4f2098c91b35a7121d4c58561a2d514ae",
   "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.2/TibiaPocket.ino.bin",
   "sprites_version": "8",
   "sprites_build": 8,
   "sprites_size": 102561370,
   "sprites_sha256": "959a535b1db820825757ca7481df4060f4794a7045f309d8ff4d940073fb716e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/sprites32.bin",
-  "notes": "v3.6.2: up to 4 creatures per hunt, 3 and 4 creature Hunt Info boxes, Shop Buyback (15 minutes), Sell Locked filter, 1H/2H callouts, Rashid +15% callout, steep pricing, Carrot and Arrow, Paladin conjures, Boss Tasks info, raid pin and live countdown, FED timer fix (sprites_build 8 unchanged)"
+  "notes": "Hotfix #147: update + Wi-Fi popups | AUTO-CHECK toggle | Fairer Lv 20+ prices (1.5x / 2x / 2.5x) | New Training and Manasitting HUDs"
 }
