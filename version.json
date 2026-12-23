@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.6.0",
-  "fw_build": 144,
-  "fw_size": 2037200,
-  "fw_sha256": "6c70d83cf231b2a3521e0e971379d3e9f721777d375c8ed846dd9141b28f14c0",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.0/TibiaPocket.ino.bin",
+  "fw_version": "3.6.1",
+  "fw_build": 145,
+  "fw_size": 2041840,
+  "fw_sha256": "26692e916f6ec08c0db37e50184c434ced1e45e9a20b475f6a670316612628c8",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.1/TibiaPocket.ino.bin",
   "sprites_version": "8",
   "sprites_build": 8,
   "sprites_size": 102561370,
   "sprites_sha256": "959a535b1db820825757ca7481df4060f4794a7045f309d8ff4d940073fb716e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/sprites32.bin",
-  "notes": "v3.6.0: rarity borders and tinted loot banners, 14 repriced runes (7 retired), UH scales with Level and ML, Health Potion 35 gp, classic 10% equipped death drop, 2h Green Stamina, Bestiary T1 +5% XP, hunt level and boss fixes, grounding and popup fixes (sprites_build 8 unchanged)"
+  "notes": "v3.6.1: Hunt Info popup (creatures, boss, notable loot, ENTER and BACK), 16 mixed-level hunts split into 186 hunts, distinct Darashia Drefia splits, Cyclopedia single-creature label fix (sprites_build 8 unchanged)"
 }
