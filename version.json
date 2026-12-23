@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.5.2",
-  "fw_build": 142,
-  "fw_size": 2031472,
-  "fw_sha256": "1673970ffb8c34f047ed30f9f0bfefd7da1a63add4eb732b40a6322f383e3663",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.2/TibiaPocket.ino.bin",
+  "fw_version": "3.5.3",
+  "fw_build": 143,
+  "fw_size": 2033984,
+  "fw_sha256": "4f7c1e497dc58909ee86e7d6be0a7c75dcca2d968ace84f4593b19ccc226f712",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.3/TibiaPocket.ino.bin",
   "sprites_version": "8",
   "sprites_build": 8,
   "sprites_size": 102561370,
   "sprites_sha256": "959a535b1db820825757ca7481df4060f4794a7045f309d8ff4d940073fb716e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/sprites32.bin",
-  "notes": "v3.5.2: hotfix, interactive Travel map badges for Edron, Darashia, Ankrahmun, Port Hope and Svargrond (locked with padlock + Lv 20 below Level 20, Mainland-style plaque with town icon at Level 20+), old baked-in Lv 25/30/35/40 labels removed (sprites_build 8 unchanged)"
+  "notes": "v3.5.3: hotfix, lock and unlock equipped gear directly from the Equipment popup (weapon, helmet, armor, legs, boots, shield, ring, amulet) and lock or unlock items directly in the Depot popups, with locks kept across Bag, Depot and Equipment (sprites_build 8 unchanged)"
 }
