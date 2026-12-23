@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.6.2",
-  "fw_build": 147,
-  "fw_size": 2070624,
-  "fw_sha256": "c7686d43f8c1090e1f35aca256e93dc4f2098c91b35a7121d4c58561a2d514ae",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.2/TibiaPocket.ino.bin",
-  "sprites_version": "8",
-  "sprites_build": 8,
-  "sprites_size": 102561370,
-  "sprites_sha256": "959a535b1db820825757ca7481df4060f4794a7045f309d8ff4d940073fb716e",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.5.0/sprites32.bin",
-  "notes": "Hotfix #147: update + Wi-Fi popups | AUTO-CHECK toggle | Fairer Lv 20+ prices (1.5x / 2x / 2.5x) | New Training and Manasitting HUDs"
+  "fw_version": "3.6.3",
+  "fw_build": 148,
+  "fw_size": 2091440,
+  "fw_sha256": "11c400afa1dc27200fa714bd11d79f28625fc0f7fb622470c0b34630aacc587e",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.3/TibiaPocket.ino.bin",
+  "sprites_version": "9",
+  "sprites_build": 9,
+  "sprites_size": 102563038,
+  "sprites_sha256": "53682bb0f4f68c91e0effe911f37c59c791478ca721dff811301e2d5a7011ac7",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.3/sprites32.bin",
+  "notes": "Parcels: ship items + gold between chars | Parcel REVIEW screen before sending | MANA POT + Regen Ring hotkeys | New raid boss every hour at :00 | Bigger Barbarians, new Carrot art | Cleaner Amulet of Loss card"
 }
