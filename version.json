@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.7.0",
-  "fw_build": 149,
-  "fw_size": 2127168,
-  "fw_sha256": "52a0d2dc75213628c10b24bf5fd4f3c1a5d2d84d336d16e14bd0f554919804af",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.7.0/TibiaPocket.ino.bin",
-  "sprites_version": "9",
-  "sprites_build": 9,
-  "sprites_size": 102563038,
-  "sprites_sha256": "53682bb0f4f68c91e0effe911f37c59c791478ca721dff811301e2d5a7011ac7",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.3/sprites32.bin",
-  "notes": "Soulforge: rebirth SF1-SF10 from Lv 100 | Heirloom item + 10 Traits | +25% HP/MP, +10% regen per rank | Hub ENDGAME menu | Stats & Bonuses popup on BAG & EQ | Death takes ALL carried gold | Guides glow-up"
+  "fw_version": "3.8.0",
+  "fw_build": 150,
+  "fw_size": 2155808,
+  "fw_sha256": "4ada2b4fae75bf1677be2966dff5c4ff9e1ee82425cc775571a149384676fcf4",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.8.0/TibiaPocket.ino.bin",
+  "sprites_version": "10",
+  "sprites_build": 10,
+  "sprites_size": 112118254,
+  "sprites_sha256": "bbe01be04d9d02238fa931a3be5af2f746c8d7d90c406dfba3ea957170b35e70",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.8.0/sprites32.bin",
+  "notes": "Player Houses: decor, trophy displays, bed + Rested XP | 12 new Lv 115-190 hunts | 5% rare hunt bosses | Soft Boots regen, Aldo in Venore Temple | Hat of the Mad +1 ML | Highest Hits | Item sources"
 }
