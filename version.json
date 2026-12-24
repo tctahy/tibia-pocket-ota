@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.6.3",
-  "fw_build": 148,
-  "fw_size": 2091440,
-  "fw_sha256": "11c400afa1dc27200fa714bd11d79f28625fc0f7fb622470c0b34630aacc587e",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.3/TibiaPocket.ino.bin",
+  "fw_version": "3.7.0",
+  "fw_build": 149,
+  "fw_size": 2127168,
+  "fw_sha256": "52a0d2dc75213628c10b24bf5fd4f3c1a5d2d84d336d16e14bd0f554919804af",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.7.0/TibiaPocket.ino.bin",
   "sprites_version": "9",
   "sprites_build": 9,
   "sprites_size": 102563038,
   "sprites_sha256": "53682bb0f4f68c91e0effe911f37c59c791478ca721dff811301e2d5a7011ac7",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.6.3/sprites32.bin",
-  "notes": "Parcels: ship items + gold between chars | Parcel REVIEW screen before sending | MANA POT + Regen Ring hotkeys | New raid boss every hour at :00 | Bigger Barbarians, new Carrot art | Cleaner Amulet of Loss card"
+  "notes": "Soulforge: rebirth SF1-SF10 from Lv 100 | Heirloom item + 10 Traits | +25% HP/MP, +10% regen per rank | Hub ENDGAME menu | Stats & Bonuses popup on BAG & EQ | Death takes ALL carried gold | Guides glow-up"
 }
