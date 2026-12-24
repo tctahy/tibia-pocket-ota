@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.8.0",
-  "fw_build": 150,
-  "fw_size": 2155808,
-  "fw_sha256": "4ada2b4fae75bf1677be2966dff5c4ff9e1ee82425cc775571a149384676fcf4",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.8.0/TibiaPocket.ino.bin",
+  "fw_version": "3.8.1",
+  "fw_build": 151,
+  "fw_size": 2155728,
+  "fw_sha256": "addc6131b19b5f1072beb72b5ca0f392540263eb0583fb3b329cf68faff52e0e",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.8.1/TibiaPocket.ino.bin",
   "sprites_version": "10",
   "sprites_build": 10,
   "sprites_size": 112118254,
   "sprites_sha256": "bbe01be04d9d02238fa931a3be5af2f746c8d7d90c406dfba3ea957170b35e70",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.8.0/sprites32.bin",
-  "notes": "Player Houses: decor, trophy displays, bed + Rested XP | 12 new Lv 115-190 hunts | 5% rare hunt bosses | Soft Boots regen, Aldo in Venore Temple | Hat of the Mad +1 ML | Highest Hits | Item sources"
+  "notes": "v3.8.1 hotfix: Rookgaard and early monsters had inflated Armor/Defense, so Lv 1 starters kept POOFing. Rat, Cave Rat, Spider, Wolf and other early creatures restored to proper values"
 }
