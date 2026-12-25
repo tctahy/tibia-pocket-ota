@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.10.0",
-  "fw_build": 153,
-  "fw_size": 2262880,
-  "fw_sha256": "bec8a311b81d9bfceeaf7b8fc2331d140920aef052a1c047e862df455f23b88c",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.0/TibiaPocket.ino.bin",
-  "sprites_version": "11",
-  "sprites_build": 11,
-  "sprites_size": 112118580,
-  "sprites_sha256": "a187a732c2d114f9c8c529f257fc47912ccbd5ee5463b4e18376cae533dfc641",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.9.0/sprites32.bin",
-  "notes": "Update time left + speed under the bar | Hunts: only real named bosses, fillers now regular spawns | CLOUD SAVES page in Options (conflict guard, safety copies) | New Guide chapter + cleaner Guide icons"
+  "fw_version": "3.10.1",
+  "fw_build": 154,
+  "fw_size": 2271696,
+  "fw_sha256": "187cd75a7ce10de781057beb4dc24bebb593b3692f9a8879b0bdf4e1a46e115a",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/TibiaPocket.ino.bin",
+  "sprites_version": "12",
+  "sprites_build": 12,
+  "sprites_size": 112115760,
+  "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
+  "notes": "3-state raid banner, 15 min active window | 5-tier creature combat scale | Offline Training 6-row layout + Guide | Active Training respawn label fix | crisp red target aura | new Scarab, cleaned Wyvern"
 }
