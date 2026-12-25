@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.10.1",
-  "fw_build": 154,
-  "fw_size": 2271696,
-  "fw_sha256": "187cd75a7ce10de781057beb4dc24bebb593b3692f9a8879b0bdf4e1a46e115a",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/TibiaPocket.ino.bin",
+  "fw_version": "3.10.2",
+  "fw_build": 155,
+  "fw_size": 2275632,
+  "fw_sha256": "7af2368a2a41b14954beccd8a23887cf59678660bc45a19e08544af0096957f4",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.2/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "3-state raid banner, 15 min active window | 5-tier creature combat scale | Offline Training 6-row layout + Guide | Active Training respawn label fix | crisp red target aura | new Scarab, cleaned Wyvern"
+  "notes": "Faster Wi-Fi OTA sprite downloads | Automatic mid-download resume after a stall or dropped connection | Firmware download auto-restarts if interrupted"
 }
