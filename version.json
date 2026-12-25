@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.9.0",
-  "fw_build": 152,
-  "fw_size": 2162816,
-  "fw_sha256": "d35fd511c91471912405bb21a78a8354d254748051be51587b03795301cb8c27",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.9.0/TibiaPocket.ino.bin",
+  "fw_version": "3.10.0",
+  "fw_build": 153,
+  "fw_size": 2262880,
+  "fw_sha256": "bec8a311b81d9bfceeaf7b8fc2331d140920aef052a1c047e862df455f23b88c",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.0/TibiaPocket.ino.bin",
   "sprites_version": "11",
   "sprites_build": 11,
   "sprites_size": 112118580,
   "sprites_sha256": "a187a732c2d114f9c8c529f257fc47912ccbd5ee5463b4e18376cae533dfc641",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.9.0/sprites32.bin",
-  "notes": "Bigger quests: levers, waves, boss phases, seals, pick-1 chests | HUNTS | QUESTS | TASK tabs | 5 lost items get sources, 9 unused runes/fluids removed (refunded) | 12h update re-check | cleaner creature sprites"
+  "notes": "Update time left + speed under the bar | Hunts: only real named bosses, fillers now regular spawns | CLOUD SAVES page in Options (conflict guard, safety copies) | New Guide chapter + cleaner Guide icons"
 }
