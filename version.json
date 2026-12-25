@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.10.4",
-  "fw_build": 157,
-  "fw_size": 2275888,
-  "fw_sha256": "f5e207013b744a4145a591743bde8f1d0bea2ef9fbd03cd706675a18b0137a7e",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.4/TibiaPocket.ino.bin",
+  "fw_version": "3.10.5",
+  "fw_build": 158,
+  "fw_size": 2275936,
+  "fw_sha256": "ac23171256f03a7976a303c615bcb1dab75e685bd941f5d90912f1a299b038bf",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.5/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Wi-Fi OTA update verified! | Faster sprite downloads with auto-resume | Auto-retry if firmware download drops"
+  "notes": "Fix Wi-Fi update memory error | Faster sprite downloads with auto-resume | Auto-retry if firmware download drops"
 }
