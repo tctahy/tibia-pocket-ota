@@ -1,11 +1,11 @@
 {
-  "version_code": 5,
-  "version_name": "1.0.0-m2",
-  "fw_parity": "3.8.1",
-  "fw_build": 151,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.0-m2/TibiaPocketMobile-v1.0-m2.apk",
-  "apk_sha256": "2a500be240f0f42714a941f18f6d69afdc3dfc1253054eb68119858b8a89e610",
-  "apk_size": 85390622,
-  "notes": "Tibia Pocket Mobile v1.0-m2 (handheld parity v3.8.1 build 151). New Royal Hall theme is the default (gilded gold frames, ruby buttons), with Stone and Wood still in Options. Classic 3-column paperdoll, full-bleed art, combat and training VFX with sound and haptics, all 44 quests, tiered houses with decor and rested bonus, rings and amulets, world map with hunt pins, Soulforge and Cyclopedia. Full-screen OG death screen, better combat framing, new medieval fonts and a new golden T app icon. Updates in place; your heroes are kept.",
-  "published_at": "2026-12-25T06:40:05Z"
+  "version_code": 6,
+  "version_name": "1.0.0-m3",
+  "fw_parity": "3.10.0",
+  "fw_build": 153,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.0-m3/TibiaPocketMobile-v1.0-m3.apk",
+  "apk_sha256": "6aeb139c57b8dfcc8c339e72f52b7bc8b8f524c108bfada78784a56eb4fdb61a",
+  "apk_size": 127790102,
+  "notes": "Big polish build with handheld parity v3.10.0. All 216 battle and hub backdrops are now HD. Sprites are HD and the mapping is fixed (Crowbar, Knife, Sickle, Carrot). Hub icons are distinct, LIVE STATS has icons, Bank shows gold coins, shop headers no longer collide with borders, and text is centered. Lists are bigger and show XP/h and gp/h on hunts. Training rows show sprites. Hunts, Quests and Tasks have tabs with sort, and there are 7 Boss Hunt Tasks. Combat has weapon and spell effects. Scrolling runs at 120Hz, the update screen shows an ETA, and the Cloud Saves foundation is in. Filler hunt bosses are removed. Your heroes are kept.",
+  "published_at": "2026-12-25T09:06:34Z"
 }
