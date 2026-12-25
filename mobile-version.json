@@ -1,11 +1,11 @@
 {
-  "version_code": 4,
-  "version_name": "1.0.0-m1d",
+  "version_code": 5,
+  "version_name": "1.0.0-m2",
   "fw_parity": "3.8.1",
   "fw_build": 151,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.0-m1d/TibiaPocketMobile-v1.0-m1d.apk",
-  "apk_sha256": "b62d63e27d386737dde811fe1603eb1ee775557a777a3acd504186a3e21f078f",
-  "apk_size": 75259310,
-  "notes": "Adds in-app updates: the app checks GitHub on launch and every 12 hours, then downloads, checks the SHA-256 and installs new builds in place. Your heroes are kept. Handheld parity v3.8.1.",
-  "published_at": "2026-12-25T02:59:46Z"
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.0-m2/TibiaPocketMobile-v1.0-m2.apk",
+  "apk_sha256": "2a500be240f0f42714a941f18f6d69afdc3dfc1253054eb68119858b8a89e610",
+  "apk_size": 85390622,
+  "notes": "Tibia Pocket Mobile v1.0-m2 (handheld parity v3.8.1 build 151). New Royal Hall theme is the default (gilded gold frames, ruby buttons), with Stone and Wood still in Options. Classic 3-column paperdoll, full-bleed art, combat and training VFX with sound and haptics, all 44 quests, tiered houses with decor and rested bonus, rings and amulets, world map with hunt pins, Soulforge and Cyclopedia. Full-screen OG death screen, better combat framing, new medieval fonts and a new golden T app icon. Updates in place; your heroes are kept.",
+  "published_at": "2026-12-25T06:40:05Z"
 }
