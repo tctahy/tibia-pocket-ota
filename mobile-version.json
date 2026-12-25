@@ -1,0 +1,11 @@
+{
+  "version_code": 4,
+  "version_name": "1.0.0-m1d",
+  "fw_parity": "3.8.1",
+  "fw_build": 151,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.0-m1d/TibiaPocketMobile-v1.0-m1d.apk",
+  "apk_sha256": "b62d63e27d386737dde811fe1603eb1ee775557a777a3acd504186a3e21f078f",
+  "apk_size": 75259310,
+  "notes": "Adds in-app updates: the app checks GitHub on launch and every 12 hours, then downloads, checks the SHA-256 and installs new builds in place. Your heroes are kept. Handheld parity v3.8.1.",
+  "published_at": "2026-12-25T02:59:46Z"
+}
