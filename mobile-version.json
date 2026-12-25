@@ -1,11 +1,11 @@
 {
-  "version_code": 6,
-  "version_name": "1.0.0-m3",
+  "version_code": 7,
+  "version_name": "1.0.0-m4",
   "fw_parity": "3.10.0",
   "fw_build": 153,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.0-m3/TibiaPocketMobile-v1.0-m3.apk",
-  "apk_sha256": "6aeb139c57b8dfcc8c339e72f52b7bc8b8f524c108bfada78784a56eb4fdb61a",
-  "apk_size": 127790102,
-  "notes": "Big polish build with handheld parity v3.10.0. All 216 battle and hub backdrops are now HD. Sprites are HD and the mapping is fixed (Crowbar, Knife, Sickle, Carrot). Hub icons are distinct, LIVE STATS has icons, Bank shows gold coins, shop headers no longer collide with borders, and text is centered. Lists are bigger and show XP/h and gp/h on hunts. Training rows show sprites. Hunts, Quests and Tasks have tabs with sort, and there are 7 Boss Hunt Tasks. Combat has weapon and spell effects. Scrolling runs at 120Hz, the update screen shows an ETA, and the Cloud Saves foundation is in. Filler hunt bosses are removed. Your heroes are kept.",
-  "published_at": "2026-12-25T09:06:34Z"
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.0-m4/TibiaPocketMobile-v1.0-m4.apk",
+  "apk_sha256": "2dfdaacc1175b88345f2a4e067de8280cade5bf43199968c36329049f691b354",
+  "apk_size": 166416503,
+  "notes": "Device parity build for the handheld v3.10.1. All 232 battle and hub backdrops are HD at 1024x1024. Active Training and Manasitting now match the handheld 1:1. The Endgame menu adds The Crucible and its Cyclopedia tab. Creatures use the 5-tier combat scale, including the Mammoth. The raid banner has 3 states, and a raid stays active for 15 minutes. The locked training target gets a crisp red silhouette aura. 17 more fixes bring Mobile in line with the Device. HP and Mana bars, and the XP bar on the hub, now show your numbers in the center with the percentage on the right. New Scarab sprite, plus cleanups on the Wyvern and 10 other monster sprites. Your heroes are kept.",
+  "published_at": "2026-12-25T21:27:21Z"
 }
