@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.10.2",
-  "fw_build": 155,
-  "fw_size": 2275632,
-  "fw_sha256": "7af2368a2a41b14954beccd8a23887cf59678660bc45a19e08544af0096957f4",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.2/TibiaPocket.ino.bin",
+  "fw_version": "3.10.3",
+  "fw_build": 156,
+  "fw_size": 2275920,
+  "fw_sha256": "b874e9f401a18e52153c98c3bd7b4e3feffd43bf4f0ee1d51adb4474554801df",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.3/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Faster Wi-Fi OTA sprite downloads | Automatic mid-download resume after a stall or dropped connection | Firmware download auto-restarts if interrupted"
+  "notes": "Fix Wi-Fi update check TLS error | Faster OTA sprite downloads with automatic resume | Firmware download auto-restarts if interrupted"
 }
