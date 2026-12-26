@@ -1,9 +1,13 @@
 {
   "product": "tamapoke-trails",
-  "version": "1.24+trails2.5",
-  "build": 25,
-  "url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.5/TamaPokeTrails.ino.bin",
-  "size": 2021712,
-  "sha256": "6455dd9b63eb8577f900669d096ad05c2bc931fd5452d49d5dae4b93bf3305c2",
-  "notes": "OTA verification build (tests live Wi-Fi download, SHA-256 verify, SD backup & reboot)."
+  "version": "1.24+trails2.6",
+  "build": 26,
+  "url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.6/TamaPokeTrails.ino.bin",
+  "size": 2027296,
+  "sha256": "9c8e9de13e56cc2b4e0653c5ae1bacb64e8d81e7263324ade4a433cf72730cb7",
+  "notes": "Adds Wi-Fi OTA sprite pack downloader & auto-unpacker (/mons/).",
+  "sprites_build": 1,
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.6/sprites.pak",
+  "sprites_size": 41746554,
+  "sprites_sha256": "4f369f6faaa617e16c5de2457ec547c8be24b410bec7411ffb607e64fcd3a2af"
 }
