@@ -1,9 +1,9 @@
 {
   "product": "tamapoke-trails",
-  "version": "1.24+trails2.3",
-  "build": 23,
-  "url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.3/TamaPokeTrails.ino.bin",
-  "size": 2021216,
-  "sha256": "249dfe6c5fb5c75d3fc2c62e0e75f565ddb0fd10f3d80adc797a3781685063f1",
-  "notes": "Settings button, Wi-Fi QR setup and automatic updates (start-up + every 12 h). Your partner and saves are kept."
+  "version": "1.24+trails2.5",
+  "build": 25,
+  "url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.5/TamaPokeTrails.ino.bin",
+  "size": 2021712,
+  "sha256": "6455dd9b63eb8577f900669d096ad05c2bc931fd5452d49d5dae4b93bf3305c2",
+  "notes": "OTA verification build (tests live Wi-Fi download, SHA-256 verify, SD backup & reboot)."
 }
