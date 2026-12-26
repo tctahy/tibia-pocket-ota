@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.10.11",
-  "fw_build": 164,
-  "fw_size": 2283536,
-  "fw_sha256": "82ffe79f106d26f2deb9db0cc550ddde4fc1d0a616cf54efe5278313e28c6ca9",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.11/TibiaPocket.ino.bin",
+  "fw_version": "3.10.12",
+  "fw_build": 165,
+  "fw_size": 2285456,
+  "fw_sha256": "17072bc3db322d0c4dc1dc6ff94e36dc8f2af4a21104e971157ca0839f8bcd4d",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.12/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Fixed Wi-Fi receive buffers for faster OTA downloads."
+  "notes": "Added daily Rashid icon on the Travel world map."
 }
