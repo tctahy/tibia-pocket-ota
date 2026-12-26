@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.10.12",
-  "fw_build": 165,
-  "fw_size": 2285456,
-  "fw_sha256": "17072bc3db322d0c4dc1dc6ff94e36dc8f2af4a21104e971157ca0839f8bcd4d",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.12/TibiaPocket.ino.bin",
+  "fw_version": "3.11.0",
+  "fw_build": 166,
+  "fw_size": 2295792,
+  "fw_sha256": "bf83dc6119d645428a6d223549480301af7c2a0a3ad768eb70adfd6d0ec02934",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.11.0/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Added daily Rashid icon on the Travel world map."
+  "notes": "Faster menus, 7-day character restore, 6 new hunts, 3-lane idle hunts, and updated rare/mythic market sell values."
 }
