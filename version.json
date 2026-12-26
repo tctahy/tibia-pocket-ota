@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.10.6",
-  "fw_build": 159,
-  "fw_size": 2279840,
-  "fw_sha256": "e10aa3a73fd5467722dfa04994a0488eaa5f26a22cb09848b3c534a3a92fb914",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.6/TibiaPocket.ino.bin",
+  "fw_version": "3.10.7",
+  "fw_build": 160,
+  "fw_size": 2281392,
+  "fw_sha256": "18182cc5472218f93487df2f2a80fb00d64de90b3cd95ad9d1d8d3a2235814bb",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.7/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Soulforge locked until you sail to Schrodinger's Island | Soulforge says born again | QR-code Wi-Fi Setup: Step 1, Step 2, Manual | Backpack packs to earlier pages after selling, depot, or parcels | Guides and Cyclopedia updated"
+  "notes": "Faster Wi-Fi update downloads"
 }
