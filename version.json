@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.14.0",
-  "fw_build": 170,
-  "fw_size": 2336576,
-  "fw_sha256": "31bf3ef92173442fe5f1ad6d61ee7643e0891c27d42baad67bfba7fa8eb18d26",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.14.0/TibiaPocket.ino.bin",
+  "fw_version": "3.14.1",
+  "fw_build": 171,
+  "fw_size": 2336304,
+  "fw_sha256": "c8cd8fc8dded9d18e848060d5843740deb38abafebf2564ed9bf4f0b93d8a5c5",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.14.1/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Task Points STORE, Idle Hunt LOG, hunt estimates, and item requirements. Hunter's Charm and Treasure Charm are +25%. 16 bright outfit dyes. Your heroes are kept."
+  "notes": "Background Cloud Sync now backs up skill training and magic level progress during play. Your heroes are kept."
 }
