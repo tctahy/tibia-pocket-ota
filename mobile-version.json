@@ -1,12 +1,12 @@
 {
-  "version_code": 11,
-  "version_name": "1.1.0-m8",
-  "version": "1.1.0-m8",
-  "fw_parity": "3.12.0",
-  "fw_build": 167,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.1.0-m8/TibiaPocketMobile-v1.1.0-m8.apk",
-  "apk_sha256": "1fa1ca75ac979d2216a7d0f5447aabeb0f4e4dede0cd04d7435458bc95231ea9",
-  "apk_size": 170834076,
-  "notes": "Matches handheld v3.12.0. Cloud Sync private beta behind Options, plus stability and guide updates. Your heroes and items are kept.",
-  "published_at": "2026-12-27T01:04:31Z"
+  "version_code": 12,
+  "version_name": "1.2.0-m9",
+  "version": "1.2.0-m9",
+  "fw_parity": "3.13.0",
+  "fw_build": 169,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.2.0-m9/TibiaPocketMobile-v1.2.0-m9.apk",
+  "apk_sha256": "56ae85c7bc12c1642de0600255a81845da65b8f65ae652fea8a5c03969e85fba",
+  "apk_size": 171028734,
+  "notes": "Matches handheld v3.13.0. Character Select gets CLOUD SYNC and Options, with guided QR pairing and faster handoff. Your Device outfit and dyes show on the phone. Dedicated FLEE and EAT buttons, Depot locks, and Skills tabs match the Device. Your heroes and items are kept.",
+  "published_at": "2026-12-27T05:14:57Z"
 }
