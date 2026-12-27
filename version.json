@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.15.0",
-  "fw_build": 172,
-  "fw_size": 2338480,
-  "fw_sha256": "21fd9c5792d82f7a6e03b0d12b5ddec50ae46477f1fdbfe40a47897ad06e94c4",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.15.0/TibiaPocket.ino.bin",
+  "fw_version": "3.16.0",
+  "fw_build": 173,
+  "fw_size": 2338976,
+  "fw_sha256": "3bdd42609adaa0a917bb1e4a6721c091a231805c5f3b014d8a1ada1c13b2e711",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.16.0/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Offline Training now uses real Tibia rates, Character Select shows Time Left, and updates are checked hourly and after Cloud Sync. Your heroes are kept."
+  "notes": "Cloud Sync checks right away on Character Select, skills and Magic Level have no cap, and the phone app keeps more of your progress in sync. Your heroes are kept."
 }
