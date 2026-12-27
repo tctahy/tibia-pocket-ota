@@ -1,12 +1,12 @@
 {
-  "version_code": 14,
-  "version_name": "1.3.0-m11",
-  "version": "1.3.0-m11",
-  "fw_parity": "3.15.0",
-  "fw_build": 172,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.3.0-m11/TibiaPocketMobile-v1.3.0-m11.apk",
-  "apk_sha256": "fce92155e548af7c19586b1495f268fe13fe7b741319aca9c84a3430cff453b9",
-  "apk_size": 172253143,
-  "notes": "Matches handheld v3.15.0. Offline Training now uses real Tibia rates, Character Select shows Time Left, PLAY is vibrant green and HOLD DELETE vibrant red, and update checks are faster. Your heroes and items are kept.",
-  "published_at": "2026-12-27T18:15:24Z"
+  "version_code": 15,
+  "version_name": "1.3.0-m12",
+  "version": "1.3.0-m12",
+  "fw_parity": "3.16.0",
+  "fw_build": 173,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.3.0-m12/TibiaPocketMobile-v1.3.0-m12.apk",
+  "apk_sha256": "1b5b7262e0f7fbd6a208bcd5e718f6356a64b99545d2f0ba0109835e95473a0e",
+  "apk_size": 172831991,
+  "notes": "Matches handheld v3.16.0. Cloud Sync checks right away, skills and Magic Level have no cap, Room Cleared shows every drop, Depot is on the Town screen for the town you are in, and the new fonts are Cinzel Bold and Alegreya Sans Bold. Your heroes and items are kept.",
+  "published_at": "2026-12-27T23:01:12Z"
 }
