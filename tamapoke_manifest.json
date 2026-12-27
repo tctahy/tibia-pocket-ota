@@ -1,13 +1,13 @@
 {
   "product": "tamapoke-trails",
-  "version": "1.25+trails2.12",
-  "build": 32,
-  "url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.12/TamaPokeTrails.ino.bin",
-  "size": 2344096,
-  "sha256": "4ca7426ff1d8a7959d17b6f883fb3a3d8ea24daf4b2c6be57e9fff5efca6190e",
-  "notes": "2.12: sharper 2x sprites, painted trails, 5 Home themes, one-tap moves, Games Hub, Trainer Card, Daily Goals, Elite Four, Gym Gauntlets, zone level caps. Your partner and saves are kept.",
-  "sprites_build": 2,
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.12/sprites.pak",
-  "sprites_size": 19177187,
-  "sprites_sha256": "3d119c56aa90665e1f4cf1aafcd4cf65dedf21d86ab7aa8cc420d7a9247edd51"
+  "version": "1.26+trails2.13",
+  "build": 33,
+  "url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.13/TamaPokeTrails.ino.bin",
+  "size": 2653744,
+  "sha256": "441e8266ee53a3ffff50410de4dcd1bed791702ceaaf7299c621065e13c4b94c",
+  "notes": "2.13: Classic 1x sprites, painted scenery, slower care drain, games pay up to 75, recommended levels, Gym Gauntlet, catch shakes and caught or broke-free message. Your partner and saves are kept.",
+  "sprites_build": 3,
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/tamapoke-v2.13/sprites.pak",
+  "sprites_size": 41746554,
+  "sprites_sha256": "4f369f6faaa617e16c5de2457ec547c8be24b410bec7411ffb607e64fcd3a2af"
 }
