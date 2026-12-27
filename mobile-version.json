@@ -1,12 +1,12 @@
 {
-  "version_code": 10,
-  "version_name": "1.0.0-m7",
-  "version": "1.0.0-m7",
-  "fw_parity": "3.11.0",
-  "fw_build": 166,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.0-m7/TibiaPocketMobile_v1.0-m7_vc10.apk",
-  "apk_sha256": "382b059b95ae04774144d9dc829ec9bed12f2a0aeccc6326c2cbf6f1277966dd",
-  "apk_size": 168754454,
-  "notes": "Matches handheld v3.11.0. New Character Select backdrop with the Fire Sword, Demon Shield, runes and potions. Deleted heroes can now be restored for 7 days, and PLAY and HOLD DELETE are spaced far apart. 6 new hunts, including Tiquanda Tarantula Caves, plus 3-lane idle hunt rates and new Rare, Legendary and Mythic sell prices. Soulforge's Merchant's Eye now pays +20% on shop sells and stacks with Rashid's +15%. BUY opens a confirmation popup with quantity steppers and MAX. Rashid's portrait shows on the World Map beside the towns he visits today. Wave and Beam attacks can be sidestepped unless you are Paralyzed. The Cyclopedia lists real hunt spawns for every creature. Combat framing stays steady through a whole hunt. Soulforge only shows on Schrodinger's Island. New ENTER GAME button, and App Updates shows the right installed version. Your heroes and items are kept.",
-  "published_at": "2026-12-26T18:58:19Z"
+  "version_code": 11,
+  "version_name": "1.1.0-m8",
+  "version": "1.1.0-m8",
+  "fw_parity": "3.12.0",
+  "fw_build": 167,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.1.0-m8/TibiaPocketMobile-v1.1.0-m8.apk",
+  "apk_sha256": "1fa1ca75ac979d2216a7d0f5447aabeb0f4e4dede0cd04d7435458bc95231ea9",
+  "apk_size": 170834076,
+  "notes": "Matches handheld v3.12.0. Cloud Sync private beta behind Options, plus stability and guide updates. Your heroes and items are kept.",
+  "published_at": "2026-12-27T01:04:31Z"
 }
