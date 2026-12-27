@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.12.0",
-  "fw_build": 167,
-  "fw_size": 2315712,
-  "fw_sha256": "5a1faa2248224ad164b86c82a843f60e16a42ebc21ddfec7ca0592944618d28a",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.12.0/TibiaPocket.ino.bin",
+  "fw_version": "3.12.1",
+  "fw_build": 168,
+  "fw_size": 2317136,
+  "fw_sha256": "8b12ac8119fee8a584ae03724245df7620852bde5b4e11fc2d5d38c7d68f2272",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.12.1/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Cloud Sync private beta behind Options, plus stability and guide updates."
+  "notes": "Cloud Sync fix: a hidden empty character slot no longer blocks loading your cloud save. Your heroes are kept."
 }
