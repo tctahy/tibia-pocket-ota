@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.13.0",
-  "fw_build": 169,
-  "fw_size": 2323168,
-  "fw_sha256": "dbec984be796e9baca539efb524fcafb629481428ef45b9d1aba799dd029a1d2",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.13.0/TibiaPocket.ino.bin",
+  "fw_version": "3.14.0",
+  "fw_build": 170,
+  "fw_size": 2336576,
+  "fw_sha256": "31bf3ef92173442fe5f1ad6d61ee7643e0891c27d42baad67bfba7fa8eb18d26",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.14.0/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Character Select gets CLOUD SYNC and Options. Browsing heroes no longer takes the game from your phone. Faster handoff and sync. Hotkeys, Demon Ham and Depot locks carry over. Your heroes are kept."
+  "notes": "Task Points STORE, Idle Hunt LOG, hunt estimates, and item requirements. Hunter's Charm and Treasure Charm are +25%. 16 bright outfit dyes. Your heroes are kept."
 }
