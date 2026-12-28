@@ -1,12 +1,12 @@
 {
-  "version_code": 16,
-  "version_name": "1.3.0-m13",
-  "version": "1.3.0-m13",
+  "version_code": 17,
+  "version_name": "1.3.0-m14",
+  "version": "1.3.0-m14",
   "fw_parity": "3.17.0",
   "fw_build": 174,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.3.0-m13/TibiaPocketMobile-v1.3.0-m13.apk",
-  "apk_sha256": "53f6298d686c89222d7e1367da20bbbcd4b16fb35be3d0d7ca99ffcd1952e119",
-  "apk_size": 173078275,
-  "notes": "Matches handheld v3.17.0. 7 new Boss Tasks, Cyclopedia attacks and loot odds, death penalty pills, HP / MP ARCS, low HP screen edge, rare loot and level up on the battle ledge, XP numbers on XP bars, Soulforge overview, and TEMPLE and HOUSE swapped on the Town Hub. Your heroes and progress are kept.",
-  "published_at": "2026-12-28T01:11:36Z"
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.3.0-m14/TibiaPocketMobile-v1.3.0-m14.apk",
+  "apk_sha256": "84606e43f4d382f4a7d3364909f2108709b5666f2b2455e093c5a84f4edd600d",
+  "apk_size": 173111155,
+  "notes": "Matches handheld v3.17.0. Smoother battle hit pacing, a short pause before Room Cleared so rare drops and level ups show, matte HP and Mana arcs inside the battle frame, Device colored status badges, Shop style Cyclopedia item tabs, and authentic Tibia 8.0 food times. Your heroes and progress are kept.",
+  "published_at": "2026-12-28T02:06:04Z"
 }
