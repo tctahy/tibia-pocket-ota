@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.19.0",
-  "fw_build": 176,
-  "fw_size": 2399216,
-  "fw_sha256": "0215744b0792b359aa2ad78b48d0d490b889b1b00f36f9edcfd5a17e6efd431a",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.19.0/TibiaPocket.ino.bin",
-  "sprites_version": "12",
-  "sprites_build": 12,
-  "sprites_size": 112115760,
-  "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Idle Hunt rows say SELECT and open a confirm with Demon Ham, the Idle Pool, and this run's max time. With 0 Demon Ham, BEGIN is greyed out. Battle SKIP is larger. Settings has AIRPLANE MODE. Gold in loot and item boxes shows a stacked gold pile. Your heroes and progress are kept."
+  "fw_version": "3.20.0",
+  "fw_build": 177,
+  "fw_size": 2438768,
+  "fw_sha256": "4a2a3a127ddbcb6757af886886abff1e68bcd9cdba3bed7b571e35c03e8c2fb0",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.20.0/TibiaPocket.ino.bin",
+  "sprites_version": "13",
+  "sprites_build": 13,
+  "sprites_size": 112202208,
+  "sprites_sha256": "b1a7dee27f6f670abe93009f94d980b6deab47e7fd94858cfdb104a7391bdcba",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.20.0/sprites32.bin",
+  "notes": "Combat 2.0 splash. Hit-backs can be dodged, blocked and soaked by armor. Shields block 2 attacks a round, like 8.0. New spell icons and spell words. Tabbed Combat Settings with Smart Auto-Weave. Your heroes and progress are kept."
 }
