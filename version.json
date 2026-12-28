@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.16.0",
-  "fw_build": 173,
-  "fw_size": 2338976,
-  "fw_sha256": "3bdd42609adaa0a917bb1e4a6721c091a231805c5f3b014d8a1ada1c13b2e711",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.16.0/TibiaPocket.ino.bin",
+  "fw_version": "3.17.0",
+  "fw_build": 174,
+  "fw_size": 2342704,
+  "fw_sha256": "f0fabd12341ea7dae11a2894b06d847d469e00307a3b1e26eb3f644c132a8295",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.17.0/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Cloud Sync checks right away on Character Select, skills and Magic Level have no cap, and the phone app keeps more of your progress in sync. Your heroes are kept."
+  "notes": "7 new Boss Tasks: Evil Eye, Grorlam, Thalas, Mahrdis, Ashmunrah, Ferumbras and Morgaroth. Cyclopedia creatures and bosses get an ATTACKS tab with damage ranges and odds. Temple and Equipment show your death penalty: green safe, red at risk. OPTIONS adds HP/MP ARCS on or off for battle. Weak / immune tags stay in the Cyclopedia. Rare loot banners now sit on the battle window's bottom ledge. Your heroes and progress are kept."
 }
