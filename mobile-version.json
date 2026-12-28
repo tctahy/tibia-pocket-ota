@@ -1,12 +1,12 @@
 {
-  "version_code": 20,
-  "version_name": "1.3.0-m17",
-  "version": "1.3.0-m17",
-  "fw_parity": "3.19.0",
-  "fw_build": 176,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.3.0-m17/TibiaPocketMobile-v1.3.0-m17.apk",
-  "apk_sha256": "5651da3c0179132ce4dbfc96cca7c059f9901c1423aacfd4d5ae246efd2a53e8",
-  "apk_size": 173179149,
-  "notes": "Matches handheld v3.19.0. Idle Hunt rows say SELECT and open a confirm popup. SORT sits beside ELIGIBLE, and Mainland heroes can idle any Mainland hunt. Room Cleared and Hunt Complete show XP on a gold reward banner and gold as a stacked gold pile in the loot. Buttons, tabs, filter pills, and Town Hub cards have a forged-metal look with slim antique-gold frames, deep enamel colors, and warm ivory labels. Your heroes and progress are kept.",
-  "published_at": "2026-12-28T15:42:29Z"
+  "version_code": 21,
+  "version_name": "1.3.0-m18",
+  "version": "1.3.0-m18",
+  "fw_parity": "3.20.0",
+  "fw_build": 177,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v1.3.0-m18/TibiaPocketMobile-v1.3.0-m18.apk",
+  "apk_sha256": "a18aef265691b6382370c275d0fca6630d07549e7a117e3c017f1fc8ed9ad8e1",
+  "apk_size": 174929116,
+  "notes": "Matches handheld v3.20.0. Combat 2.0: area spells and runes splash down the line of creatures. Creatures that hit back after a splash can be dodged, blocked and soaked by armor, and like Tibia 8.0 your shield blocks at most 2 attacks a round. Bows, crossbows, Sorcerers and Druids dodge melee by speed. New spell icons, floating spell words, tabbed Combat Settings with Smart Auto-Weave, and Guides that explain every number with worked examples. Your heroes and progress are kept.",
+  "published_at": "2026-12-28T23:58:28Z"
 }
