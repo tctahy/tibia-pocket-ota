@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.18.0",
-  "fw_build": 175,
-  "fw_size": 2388720,
-  "fw_sha256": "818bbf3a1da458ffcf29d53e7725750a49caacb5f4a9f6580be168e29a02c272",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.18.0/TibiaPocket.ino.bin",
+  "fw_version": "3.19.0",
+  "fw_build": 176,
+  "fw_size": 2399216,
+  "fw_sha256": "0215744b0792b359aa2ad78b48d0d490b889b1b00f36f9edcfd5a17e6efd431a",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.19.0/TibiaPocket.ino.bin",
   "sprites_version": "12",
   "sprites_build": 12,
   "sprites_size": 112115760,
   "sprites_sha256": "0c549e978dd49c6d1311d54f719d6646113bcf1a58e11195b5d195d6f6d4773e",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.10.1/sprites32.bin",
-  "notes": "Smoother battles: HP bars and attacks now move smoothly. New SKIP ROOMS switch on Room Cleared and the Hotkeys screen goes straight to the next room; HUNT CLEARED still shows. Ice Rapier works like Tibia 8.0: it shatters on its first attack. Stacked items show an x# badge and the death pill reads ON DEATH: 1% XP. New Fire Devil look. Killing blows show only the HP the monster had left. The low HP red glow shows on every screen. Locked items stay locked between Device and phone. Your heroes and progress are kept."
+  "notes": "Idle Hunt rows say SELECT and open a confirm with Demon Ham, the Idle Pool, and this run's max time. With 0 Demon Ham, BEGIN is greyed out. Battle SKIP is larger. Settings has AIRPLANE MODE. Gold in loot and item boxes shows a stacked gold pile. Your heroes and progress are kept."
 }
