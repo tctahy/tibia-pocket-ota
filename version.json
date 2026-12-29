@@ -1,13 +1,13 @@
 {
-  "fw_version": "3.20.0",
-  "fw_build": 177,
-  "fw_size": 2438768,
-  "fw_sha256": "4a2a3a127ddbcb6757af886886abff1e68bcd9cdba3bed7b571e35c03e8c2fb0",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.20.0/TibiaPocket.ino.bin",
-  "sprites_version": "13",
-  "sprites_build": 13,
-  "sprites_size": 112202208,
-  "sprites_sha256": "b1a7dee27f6f670abe93009f94d980b6deab47e7fd94858cfdb104a7391bdcba",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v3.20.0/sprites32.bin",
-  "notes": "Combat 2.0 splash. Hit-backs can be dodged, blocked and soaked by armor. Shields block 2 attacks a round, like 8.0. New spell icons and spell words. Tabbed Combat Settings with Smart Auto-Weave. Your heroes and progress are kept."
+  "fw_version": "4.0.0",
+  "fw_build": 178,
+  "fw_size": 2478720,
+  "fw_sha256": "74cf739b17e2bdf5f49c2a15c982b528966897ae08cf9146481ad22cfa210d4d",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.0.0/TibiaPocket.ino.bin",
+  "sprites_version": "14",
+  "sprites_build": 14,
+  "sprites_size": 115753508,
+  "sprites_sha256": "faa75b4031d82dd1c1f10ffdd84ca8ff40c2857e5425de7a7e26ed51dc99d6a3",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.0.0/sprites32.bin",
+  "notes": "Drop 2: World Boss Raids, 20 Boss Tasks with daily trophies, AMMO slot, Ironman, Hardcore and Hall of Fame, Postman and Djinn War, live XP/h, battle status badges and a low HP glow setting. Your heroes and progress are kept."
 }
