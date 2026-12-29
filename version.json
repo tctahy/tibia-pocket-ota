@@ -1,13 +1,13 @@
 {
-  "fw_version": "4.0.0",
-  "fw_build": 178,
-  "fw_size": 2478720,
-  "fw_sha256": "74cf739b17e2bdf5f49c2a15c982b528966897ae08cf9146481ad22cfa210d4d",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.0.0/TibiaPocket.ino.bin",
+  "fw_version": "4.0.1",
+  "fw_build": 179,
+  "fw_size": 2479136,
+  "fw_sha256": "2c70e566945395e7201653a1661d4f65f29817a97215797609afd27f863e2801",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.0.1/TibiaPocket.ino.bin",
   "sprites_version": "14",
   "sprites_build": 14,
   "sprites_size": 115753508,
   "sprites_sha256": "faa75b4031d82dd1c1f10ffdd84ca8ff40c2857e5425de7a7e26ed51dc99d6a3",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.0.0/sprites32.bin",
-  "notes": "Drop 2: World Boss Raids, 20 Boss Tasks with daily trophies, AMMO slot, Ironman, Hardcore and Hall of Fame, Postman and Djinn War, live XP/h, battle status badges and a low HP glow setting. Your heroes and progress are kept."
+  "notes": "XP/h now updates every 5 seconds for a calmer read. Includes all of Drop 2: World Boss Raids, 20 Boss Tasks, AMMO slot, Ironman and Hardcore, live XP/h, status badges and a low HP glow setting. Your heroes and progress are kept."
 }
