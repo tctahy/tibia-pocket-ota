@@ -1,12 +1,12 @@
 {
-  "version_code": 24,
-  "version_name": "2.1.0",
-  "version": "2.1.0",
-  "fw_parity": "4.1.0",
-  "fw_build": 180,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.1.0/TibiaPocketMobile-v2.1.0.apk",
-  "apk_sha256": "32518d1909dc22f076ee11c55538a2ea7ff96756e03d53889895fff5b77d45ea",
+  "version_code": 25,
+  "version_name": "2.1.1",
+  "version": "2.1.1",
+  "fw_parity": "4.1.2",
+  "fw_build": 182,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.1.1/TibiaPocketMobile-v2.1.1.apk",
+  "apk_sha256": "50313c262b0fd6c9a4a2897111fc53b3f727c23ffc455f45186640d0afb4d049",
   "apk_size": 177390917,
-  "notes": "Matches handheld v4.1.0. 45 new 8.0 items, 12 Backpack Skins, Ultimate Explosion, Boss Task and Bestiary levels that match 8.0, and Cloud Sync open to everyone: scan your handheld's LINK PHONE QR. Your heroes are kept.",
-  "published_at": "2026-12-29T17:16:05Z"
+  "notes": "Matches handheld v4.1.2. Safer saves: a cloud copy never replaces a phone save that is further along without asking, and this phone keeps a local backup before loading a cloud copy. Your heroes are kept.",
+  "published_at": "2026-12-29T18:57:01Z"
 }
