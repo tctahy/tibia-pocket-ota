@@ -1,12 +1,12 @@
 {
-  "version_code": 22,
-  "version_name": "2.0.0",
-  "version": "2.0.0",
-  "fw_parity": "4.0.0",
-  "fw_build": 178,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.0.0/TibiaPocketMobile-v2.0.0.apk",
-  "apk_sha256": "9188c4f22663ef54313c8811bee90a8e271e8dd7f41d76440ae1e331505b881d",
+  "version_code": 23,
+  "version_name": "2.0.1",
+  "version": "2.0.1",
+  "fw_parity": "4.0.1",
+  "fw_build": 179,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.0.1/TibiaPocketMobile-v2.0.1.apk",
+  "apk_sha256": "a87f6354d7bab08c196e17f82779bb4cb49df36fb421931fb73d51feec1724f4",
   "apk_size": 176905633,
-  "notes": "Matches handheld v4.0.0. World Boss Raids, 20 Boss Tasks with daily trophies, a 3, 2, 1, FIGHT! boss countdown, the Paladin AMMO slot, Ironman and Hardcore modes with the Hall of Fame, the Postman Missions and the Djinn War, 4 new hunts, live XP/h in battle, battle status badges, a LOW HP GLOW slider in Combat Settings (default 40%), room and creature counts that stay on screen, and the Backpack MOVE button. Your heroes and progress are kept.",
-  "published_at": "2026-12-29T04:37:38Z"
+  "notes": "Matches handheld v4.0.1. XP/h now updates every 5 seconds for a calmer read, rounded to 3 digits (like 412k or 1.25M). Includes everything from v2.0.0. Your heroes and progress are kept.",
+  "published_at": "2026-12-29T05:18:52Z"
 }
