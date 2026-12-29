@@ -1,12 +1,12 @@
 {
-  "version_code": 23,
-  "version_name": "2.0.1",
-  "version": "2.0.1",
-  "fw_parity": "4.0.1",
-  "fw_build": 179,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.0.1/TibiaPocketMobile-v2.0.1.apk",
-  "apk_sha256": "a87f6354d7bab08c196e17f82779bb4cb49df36fb421931fb73d51feec1724f4",
-  "apk_size": 176905633,
-  "notes": "Matches handheld v4.0.1. XP/h now updates every 5 seconds for a calmer read, rounded to 3 digits (like 412k or 1.25M). Includes everything from v2.0.0. Your heroes and progress are kept.",
-  "published_at": "2026-12-29T05:18:52Z"
+  "version_code": 24,
+  "version_name": "2.1.0",
+  "version": "2.1.0",
+  "fw_parity": "4.1.0",
+  "fw_build": 180,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.1.0/TibiaPocketMobile-v2.1.0.apk",
+  "apk_sha256": "32518d1909dc22f076ee11c55538a2ea7ff96756e03d53889895fff5b77d45ea",
+  "apk_size": 177390917,
+  "notes": "Matches handheld v4.1.0. 45 new 8.0 items, 12 Backpack Skins, Ultimate Explosion, Boss Task and Bestiary levels that match 8.0, and Cloud Sync open to everyone: scan your handheld's LINK PHONE QR. Your heroes are kept.",
+  "published_at": "2026-12-29T17:16:05Z"
 }
