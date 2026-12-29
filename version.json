@@ -1,13 +1,13 @@
 {
-  "fw_version": "4.0.1",
-  "fw_build": 179,
-  "fw_size": 2479136,
-  "fw_sha256": "2c70e566945395e7201653a1661d4f65f29817a97215797609afd27f863e2801",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.0.1/TibiaPocket.ino.bin",
-  "sprites_version": "14",
-  "sprites_build": 14,
-  "sprites_size": 115753508,
-  "sprites_sha256": "faa75b4031d82dd1c1f10ffdd84ca8ff40c2857e5425de7a7e26ed51dc99d6a3",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.0.0/sprites32.bin",
-  "notes": "XP/h now updates every 5 seconds for a calmer read. Includes all of Drop 2: World Boss Raids, 20 Boss Tasks, AMMO slot, Ironman and Hardcore, live XP/h, status badges and a low HP glow setting. Your heroes and progress are kept."
+  "fw_version": "4.1.0",
+  "fw_build": 180,
+  "fw_size": 2625280,
+  "fw_sha256": "531c2f9e75af0b6994bde6156834235d9b2c6d54e9d450b747ff05a4fa870a58",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.0/TibiaPocket.ino.bin",
+  "sprites_version": "15",
+  "sprites_build": 15,
+  "sprites_size": 115843365,
+  "sprites_sha256": "478d46c63a4b7ea1a68ba5b75de46a28297a352560020c48364797cebc830279",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.0/sprites32.bin",
+  "notes": "Drop 3: smoother screens, 45 new 8.0 items, 12 Backpack Skins and Ultimate Explosion is back. Boss Task, Bestiary, hunt and item levels match 8.0. Cloud Sync is on for every handheld. Your heroes are kept."
 }
