@@ -1,13 +1,13 @@
 {
-  "fw_version": "4.1.0",
-  "fw_build": 180,
-  "fw_size": 2625280,
-  "fw_sha256": "531c2f9e75af0b6994bde6156834235d9b2c6d54e9d450b747ff05a4fa870a58",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.0/TibiaPocket.ino.bin",
+  "fw_version": "4.1.1",
+  "fw_build": 181,
+  "fw_size": 2625392,
+  "fw_sha256": "2373be10bbdb79d6f41c7285a3ccfab4a7caab25d1bd3e6d74a58f27bcd80de4",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.1/TibiaPocket.ino.bin",
   "sprites_version": "15",
   "sprites_build": 15,
   "sprites_size": 115843365,
   "sprites_sha256": "478d46c63a4b7ea1a68ba5b75de46a28297a352560020c48364797cebc830279",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.0/sprites32.bin",
-  "notes": "Drop 3: smoother screens, 45 new 8.0 items, 12 Backpack Skins and Ultimate Explosion is back. Boss Task, Bestiary, hunt and item levels match 8.0. Cloud Sync is on for every handheld. Your heroes are kept."
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.1/sprites32.bin",
+  "notes": "Hotfix: smoother screen fix. Removed a flickering line that could appear across the screen. Your heroes are kept."
 }
