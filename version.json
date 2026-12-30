@@ -1,14 +1,14 @@
 {
-  "fw_version": "4.3.0",
-  "fw_build": 187,
-  "fw_size": 2449216,
-  "fw_sha256": "2b999256125d99e430815611b8619533902a6332436f70b33e17b71b879a96c5",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.3.0/TibiaPocket.ino.bin",
-  "sprites_version": "17",
-  "sprites_build": 17,
-  "sprites_size": 116011987,
-  "sprites_sha256": "58cc38f4d5d10a8852a54e17d3bec88415810777f25256fda895532d3c0ec6e2",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.3.0/sprites32.bin",
-  "notes": "Hunt and quest summaries stay readable. JOIN ACCOUNT lets a replacement handheld use the phone. Hunts for levels 80 to 129 are on the card. Boots of Haste and Time Ring stack to +20%.",
-  "published_at": "2026-12-30T20:21:39Z"
+  "fw_version": "4.4.0",
+  "fw_build": 188,
+  "fw_size": 2471312,
+  "fw_sha256": "51e6df9d639a0f37d6ce78373b7e9617ba37a30c752b91d14c76f585ec0fe5ba",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.4.0/TibiaPocket.ino.bin",
+  "sprites_version": "18",
+  "sprites_build": 18,
+  "sprites_size": 116040680,
+  "sprites_sha256": "c847b1b7aee8f6c76257595eb108dada3c580e73ba742f398deb4583edf48f1e",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.4.0/sprites32.bin",
+  "notes": "Quest log shows the next step and a hint. Some quests need pieces from named creatures. Town invasions start at :30, every 2 hours. Amazon Shield can drop in orc invasions. Finished quests can be replayed. No second prize.",
+  "published_at": "2026-12-30T20:46:55Z"
 }
