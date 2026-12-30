@@ -1,12 +1,12 @@
 {
-  "version_code": 29,
-  "version_name": "2.3.0",
-  "version": "2.3.0",
-  "fw_parity": "4.3.0",
-  "fw_build": 187,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.3.0/TibiaPocketMobile-v2.3.0.apk",
-  "apk_sha256": "cade904dfbe425a3d9a1779bd8b7f970c6102536e91c09cbdfbd20e5ea73ebac",
-  "apk_size": 177601853,
-  "notes": "Matches handheld v4.3.0 build 187. Hunt and quest summaries stay readable, hunt cards show notable loot, APPROVE DEVICE lets a linked phone approve a replacement handheld, hunts for levels 80 to 129, and Boots of Haste and a Time Ring stack to +20%. Your heroes and progress are kept.",
-  "published_at": "2026-12-30T20:21:39Z"
+  "version_code": 30,
+  "version_name": "2.4.0",
+  "version": "2.4.0",
+  "fw_parity": "4.4.0",
+  "fw_build": 188,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.4.0/TibiaPocketMobile-v2.4.0.apk",
+  "apk_sha256": "46c339a511acc04a2d55b4dfcdda6365c0db96ab4f32d646c16efd993cb9b386",
+  "apk_size": 177895353,
+  "notes": "Matches handheld v4.4.0 build 188. The quest log shows the next step and a hint. Some quests ask for pieces from named creatures. Town invasions start at :30, every 2 hours. The Amazon Shield can drop rarely in orc invasions. It stays in the Crucible shop. A finished quest can be replayed. The reward is given only once.",
+  "published_at": "2026-12-30T20:46:55Z"
 }
