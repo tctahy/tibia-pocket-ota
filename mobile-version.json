@@ -1,12 +1,12 @@
 {
-  "version_code": 25,
-  "version_name": "2.1.1",
-  "version": "2.1.1",
-  "fw_parity": "4.1.2",
-  "fw_build": 182,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.1.1/TibiaPocketMobile-v2.1.1.apk",
-  "apk_sha256": "50313c262b0fd6c9a4a2897111fc53b3f727c23ffc455f45186640d0afb4d049",
+  "version_code": 26,
+  "version_name": "2.1.2",
+  "version": "2.1.2",
+  "fw_parity": "4.1.3",
+  "fw_build": 183,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.1.2/TibiaPocketMobile-v2.1.2.apk",
+  "apk_sha256": "af55cd310138ab365b970e32aa69b6ba71af8073db815475f8151b08a61cd652",
   "apk_size": 177390917,
-  "notes": "Matches handheld v4.1.2. Safer saves: a cloud copy never replaces a phone save that is further along without asking, and this phone keeps a local backup before loading a cloud copy. Your heroes are kept.",
-  "published_at": "2026-12-29T18:57:01Z"
+  "notes": "Matches handheld v4.1.3. Hotfix: heroes now save even when storage is full, and Cloud Sync waits until the hero is saved. Cloud Sync also no longer treats already collected training as newer phone progress. Your heroes are kept.",
+  "published_at": "2026-12-30T00:10:49Z"
 }
