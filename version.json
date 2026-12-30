@@ -1,14 +1,14 @@
 {
-  "fw_version": "4.2.0",
-  "fw_build": 186,
-  "fw_size": 2436512,
-  "fw_sha256": "878054d900c9cf52d0e8819641889f2725a4c9f79671ad6f59dbcd7f06d082fc",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.2.0/TibiaPocket.ino.bin",
-  "sprites_version": "16",
-  "sprites_build": 16,
-  "sprites_size": 116032405,
-  "sprites_sha256": "ef2ae3f48459d692d6abeea4f66dd5786bd2d2c8ff7fb0a1e48580e253525dca",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.2.0/sprites32.bin",
-  "notes": "Any vocation can use melee, spears and stars. Bows stay Paladin only. Area hits meet Armor. Soulforge fixes and Vestiges. Price and rarity rebalance. SELL ALL. Quest Log safety. Crucible wave stays readable. Boots of Haste and Time Ring give +10% attack speed.",
-  "published_at": "2026-12-30T05:26:21Z"
+  "fw_version": "4.3.0",
+  "fw_build": 187,
+  "fw_size": 2449216,
+  "fw_sha256": "2b999256125d99e430815611b8619533902a6332436f70b33e17b71b879a96c5",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.3.0/TibiaPocket.ino.bin",
+  "sprites_version": "17",
+  "sprites_build": 17,
+  "sprites_size": 116011987,
+  "sprites_sha256": "58cc38f4d5d10a8852a54e17d3bec88415810777f25256fda895532d3c0ec6e2",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.3.0/sprites32.bin",
+  "notes": "Hunt and quest summaries stay readable. JOIN ACCOUNT lets a replacement handheld use the phone. Hunts for levels 80 to 129 are on the card. Boots of Haste and Time Ring stack to +20%.",
+  "published_at": "2026-12-30T20:21:39Z"
 }
