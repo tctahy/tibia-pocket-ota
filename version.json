@@ -1,13 +1,13 @@
 {
-  "fw_version": "4.1.2",
-  "fw_build": 182,
-  "fw_size": 2626080,
-  "fw_sha256": "9eaee548e2b66a682c440fcea5ab1b3ed29565394d0d3e04e1b221819f8de5af",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.2/TibiaPocket.ino.bin",
+  "fw_version": "4.1.3",
+  "fw_build": 183,
+  "fw_size": 2629456,
+  "fw_sha256": "0bb233f5ad5c4f10eca499df57840cc5e22269bb6aead6fd528b093e2a906d7d",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.3/TibiaPocket.ino.bin",
   "sprites_version": "15",
   "sprites_build": 15,
   "sprites_size": 115843365,
   "sprites_sha256": "478d46c63a4b7ea1a68ba5b75de46a28297a352560020c48364797cebc830279",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.2/sprites32.bin",
-  "notes": "Hotfix: safer saves. Training is saved right away, updates save before restarting, and a cloud copy never replaces a handheld save that is further along without asking. Your heroes are kept."
+  "notes": "Hotfix: heroes now save even when storage is full, and Cloud Sync waits until the hero is saved. Your heroes are kept."
 }
