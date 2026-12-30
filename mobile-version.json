@@ -1,12 +1,12 @@
 {
-  "version_code": 28,
-  "version_name": "2.2.0",
-  "version": "2.2.0",
-  "fw_parity": "4.2.0",
-  "fw_build": 186,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.2.0/TibiaPocketMobile-v2.2.0.apk",
-  "apk_sha256": "30a0a14a0d9773c6a9b68390b0c7761e83a00eae54d4cd926d92b1a18391dbf5",
-  "apk_size": 177407305,
-  "notes": "Matches handheld v4.2.0 build 186. Quest Log safety, Soulforge fixes, price and rarity rebalance, Boots of Haste and Time Ring +10% attack speed, and phone loot overflow fix.",
-  "published_at": "2026-12-30T05:26:21Z"
+  "version_code": 29,
+  "version_name": "2.3.0",
+  "version": "2.3.0",
+  "fw_parity": "4.3.0",
+  "fw_build": 187,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.3.0/TibiaPocketMobile-v2.3.0.apk",
+  "apk_sha256": "cade904dfbe425a3d9a1779bd8b7f970c6102536e91c09cbdfbd20e5ea73ebac",
+  "apk_size": 177601853,
+  "notes": "Matches handheld v4.3.0 build 187. Hunt and quest summaries stay readable, hunt cards show notable loot, APPROVE DEVICE lets a linked phone approve a replacement handheld, hunts for levels 80 to 129, and Boots of Haste and a Time Ring stack to +20%. Your heroes and progress are kept.",
+  "published_at": "2026-12-30T20:21:39Z"
 }
