@@ -1,13 +1,14 @@
 {
-  "fw_version": "4.1.3",
-  "fw_build": 183,
-  "fw_size": 2629456,
-  "fw_sha256": "0bb233f5ad5c4f10eca499df57840cc5e22269bb6aead6fd528b093e2a906d7d",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.3/TibiaPocket.ino.bin",
+  "fw_version": "4.2.0",
+  "fw_build": 186,
+  "fw_size": 2436512,
+  "fw_sha256": "878054d900c9cf52d0e8819641889f2725a4c9f79671ad6f59dbcd7f06d082fc",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.2.0/TibiaPocket.ino.bin",
   "sprites_version": "15",
   "sprites_build": 15,
-  "sprites_size": 115843365,
-  "sprites_sha256": "478d46c63a4b7ea1a68ba5b75de46a28297a352560020c48364797cebc830279",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.1.2/sprites32.bin",
-  "notes": "Hotfix: heroes now save even when storage is full, and Cloud Sync waits until the hero is saved. Your heroes are kept."
+  "sprites_size": 116032405,
+  "sprites_sha256": "ef2ae3f48459d692d6abeea4f66dd5786bd2d2c8ff7fb0a1e48580e253525dca",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.2.0/sprites32.bin",
+  "notes": "Any vocation can use melee, spears and stars. Bows stay Paladin only. Area hits meet Armor. Soulforge fixes and Vestiges. Price and rarity rebalance. SELL ALL. Quest Log safety. Crucible wave stays readable. Boots of Haste and Time Ring give +10% attack speed.",
+  "published_at": "2026-12-30T05:26:21Z"
 }
