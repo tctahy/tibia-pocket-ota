@@ -1,12 +1,12 @@
 {
-  "version_code": 30,
-  "version_name": "2.4.0",
-  "version": "2.4.0",
-  "fw_parity": "4.4.0",
-  "fw_build": 188,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.4.0/TibiaPocketMobile-v2.4.0.apk",
-  "apk_sha256": "46c339a511acc04a2d55b4dfcdda6365c0db96ab4f32d646c16efd993cb9b386",
-  "apk_size": 177895353,
-  "notes": "Matches handheld v4.4.0 build 188. The quest log shows the next step and a hint. Some quests ask for pieces from named creatures. Town invasions start at :30, every 2 hours. The Amazon Shield can drop rarely in orc invasions. It stays in the Crucible shop. A finished quest can be replayed. The reward is given only once.",
-  "published_at": "2026-12-30T20:46:55Z"
+  "version_code": 32,
+  "version_name": "2.6.0",
+  "version": "2.6.0",
+  "fw_parity": "4.6.0",
+  "fw_build": 190,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.6.0/TibiaPocketMobile-v2.6.0.apk",
+  "apk_sha256": "6d04056541941d4e521ec8d8194d86a28acb37653939b9323c393483e22f6906",
+  "apk_size": 189477527,
+  "notes": "Matches handheld v4.6.0 build 190. New islands, pirate quests, and nine new outfits. A four-chapter saga starts at level 100. Raid timers now count down live, invasion waves are bigger, and invasions and boss raids end with a victory loot screen. The phone has ten improved backgrounds that fill the screen. Update the handheld and phone together.",
+  "published_at": "2026-12-31T01:01:11Z"
 }
