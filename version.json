@@ -1,14 +1,14 @@
 {
-  "fw_version": "4.4.0",
-  "fw_build": 188,
-  "fw_size": 2471312,
-  "fw_sha256": "51e6df9d639a0f37d6ce78373b7e9617ba37a30c752b91d14c76f585ec0fe5ba",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.4.0/TibiaPocket.ino.bin",
-  "sprites_version": "18",
-  "sprites_build": 18,
-  "sprites_size": 116040680,
-  "sprites_sha256": "c847b1b7aee8f6c76257595eb108dada3c580e73ba742f398deb4583edf48f1e",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.4.0/sprites32.bin",
-  "notes": "Quest log shows the next step and a hint. Some quests need pieces from named creatures. Town invasions start at :30, every 2 hours. Amazon Shield can drop in orc invasions. Finished quests can be replayed. No second prize.",
-  "published_at": "2026-12-30T20:46:55Z"
+  "fw_version": "4.6.0",
+  "fw_build": 190,
+  "fw_size": 2498704,
+  "fw_sha256": "ad1aadf96e3e29eecaeeaed2f8f3c9da9eaf70bd62f39dddf08df9770a8a6837",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.6.0/TibiaPocket.ino.bin",
+  "sprites_version": "20",
+  "sprites_build": 20,
+  "sprites_size": 120349888,
+  "sprites_sha256": "1fdaf88cac61d392cbdd4aebe70bd199b23ac4ac29896e0566c5a5f35a9e8646",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.6.0/sprites32.bin",
+  "notes": "New islands, pirate quests, outfits, and a four-chapter saga. Live raid timers, bigger invasion waves, and victory loot screens. Update the handheld and phone together.",
+  "published_at": "2026-12-31T01:01:11Z"
 }
