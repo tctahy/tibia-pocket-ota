@@ -1,12 +1,12 @@
 {
-  "version_code": 32,
-  "version_name": "2.6.0",
-  "version": "2.6.0",
-  "fw_parity": "4.6.0",
-  "fw_build": 190,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.6.0/TibiaPocketMobile-v2.6.0.apk",
-  "apk_sha256": "6d04056541941d4e521ec8d8194d86a28acb37653939b9323c393483e22f6906",
-  "apk_size": 189477527,
-  "notes": "Matches handheld v4.6.0 build 190. New islands, pirate quests, and nine new outfits. A four-chapter saga starts at level 100. Raid timers now count down live, invasion waves are bigger, and invasions and boss raids end with a victory loot screen. The phone has ten improved backgrounds that fill the screen. Update the handheld and phone together.",
-  "published_at": "2026-12-31T01:01:11Z"
+  "version_code": 40,
+  "version_name": "2.9.0",
+  "version": "2.9.0",
+  "fw_parity": "4.9.0",
+  "fw_build": 220,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.9.0/TibiaPocketMobile-v2.9.0.apk",
+  "apk_sha256": "efcc430a5b09bed939342a8846265db0bf809d6f8ff07091e804a8e08a7e9a4b",
+  "apk_size": 188275532,
+  "notes": "Matches handheld v4.9.0 build 220. Green Stamina shows on the hunt list, the Hunt Info card and BAG / EQ. Both Minotaur Raids can drop a rare Nose Ring, the Berserk Potion gives knights +5 melee, new Thais and Carlin art, and Crucible and Cyclopedia polish. Bluetooth save transfer unlocks in a coming update. Update the handheld and phone together.",
+  "published_at": "2027-01-01T20:45:13Z"
 }
