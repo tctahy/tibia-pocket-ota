@@ -1,14 +1,14 @@
 {
-  "fw_version": "4.6.0",
-  "fw_build": 190,
-  "fw_size": 2498704,
-  "fw_sha256": "ad1aadf96e3e29eecaeeaed2f8f3c9da9eaf70bd62f39dddf08df9770a8a6837",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.6.0/TibiaPocket.ino.bin",
-  "sprites_version": "20",
-  "sprites_build": 20,
-  "sprites_size": 120349888,
-  "sprites_sha256": "1fdaf88cac61d392cbdd4aebe70bd199b23ac4ac29896e0566c5a5f35a9e8646",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.6.0/sprites32.bin",
-  "notes": "New islands, pirate quests, outfits, and a four-chapter saga. Live raid timers, bigger invasion waves, and victory loot screens. Update the handheld and phone together.",
-  "published_at": "2026-12-31T01:01:11Z"
+  "fw_version": "4.9.0",
+  "fw_build": 220,
+  "fw_size": 2828256,
+  "fw_sha256": "331f2da13d8218a9d9b31fd541bb8f30de6a4feb76b4d3a22756b1961ea4d07d",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.9.0/TibiaPocket.ino.bin",
+  "sprites_version": "21",
+  "sprites_build": 21,
+  "sprites_size": 120357126,
+  "sprites_sha256": "c317bb79ea00f644bcaab149e1038e6c76650716f49c658c1e12db34442c0d99",
+  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.9.0/sprites32.bin",
+  "notes": "Stamina at a glance on hunts and BAG / EQ, a rare Nose Ring from Minotaur Raids, a real Berserk Potion, new Thais and Carlin art, faster combat, steadier updates, and Crucible and Cyclopedia polish. Bluetooth save transfer unlocks in a coming update. Update the handheld and phone together.",
+  "published_at": "2027-01-01T20:45:13Z"
 }
