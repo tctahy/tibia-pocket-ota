@@ -1,0 +1,71 @@
+Tibia Pocket OTA audit, 2027-01-01 21:57 EST
+PASS   SHA256SUMS.txt matches local files: 2 files
+PASS   Device manifest fw_size/fw_sha256 match TibiaPocket.ino.bin: 2835552 bytes f7ff0fa52844d004258ded767f965ccbabdb45cc9facc6f983d1c17d5692e82e
+PASS   Mobile manifest apk_size/apk_sha256 match the APK: TibiaPocketMobile-v2.9.2.apk 188210200 bytes 0ec901f90eb00b8736077c6c37b8bb15dd323114c2506006efbd5d1475e0b796
+PASS   Published sprites32.bin carries the TPD3 trailer: content id 0xa321e50a, firmware 0xa321e50a
+PASS   Device manifest sprites_size/sprites_sha256 match sprites32.bin: 120357126 bytes c317bb79ea00f644bcaab149e1038e6c76650716f49c658c1e12db34442c0d99
+PASS   version.json and manifest.json are identical
+PASS   mobile-version.json and mobile_manifest.json are identical
+PASS   Flash headroom: sketch 2,835,299 of 3,145,728, 310,429 bytes free (need at least 262,144 free, slot must be 3,145,728)
+PASS   Internal RAM headroom (static globals): globals 131,480 of 327,680, 196,200 bytes left for locals (need at least 153,600)
+PASS   Sketch size vs previous release: +7216 bytes (previous 2,828,083)
+PASS   Globals vs previous release: +288 bytes (previous 131,192)
+PASS   Runtime boot heap: 16 boot lines, need internal >= 160000 and largest >= 32768
+PASS   Perf gate: static DRAM: globals 131,480, limit 137,460
+PASS   Perf gate: sketch size: sketch 2,835,299, limit 2,883,584
+PASS   Perf gate: boot heap floor: 16 boots, lowest internal 168,592, need 165,000
+FAIL   Perf gate: steady PSRAM headroom: 62 [mem] lines, lowest psram_free 1,549,988, need 1,572,864
+PASS   Partition table byte-identical to previous build: new sha256 ace02503447d0f470692e65fa76002f2d77a92dc81cd3813d8aa66718d716da9, previous sha256 ace02503447d0f470692e65fa76002f2d77a92dc81cd3813d8aa66718d716da9
+       changed files (83f5458..HEAD):
+         firmware/TibiaPocket/TibiaPocket.ino               |  27 ++++-
+         firmware/TibiaPocket/account_sync.cpp              |   8 ++
+         firmware/TibiaPocket/account_sync.h                |   2 +
+         firmware/TibiaPocket/cloud_account.h               |   3 +
+         firmware/TibiaPocket/cloud_device.h                |   3 +
+         firmware/TibiaPocket/cloud_sync.cpp                |  48 +++++++-
+         firmware/TibiaPocket/cloud_sync.h                  |  24 ++++
+         firmware/TibiaPocket/crash_guard.h                 |  76 ++++++++++++
+         firmware/TibiaPocket/crash_guard_device.h          | 107 ++++++++++++++++
+         firmware/TibiaPocket/crash_report_device.h         |  74 +++++++++++
+         firmware/TibiaPocket/game.h                        |   3 +
+         firmware/TibiaPocket/perf_diag.cpp                 |   8 ++
+         firmware/TibiaPocket/perf_diag.h                   |   1 +
+         firmware/TibiaPocket/pocket.cpp                    |   7 ++
+         firmware/TibiaPocket/pocket_ui.cpp                 |  38 +++++-
+         firmware/TibiaPocket/ui_layout.h                   |   5 +
+         firmware/TibiaPocket/wifi_ota.h                    |  54 ++++++---
+         firmware/TibiaPocket/wifi_ota_impl.h               |  14 ++-
+         mobile/app/assets/data/guides.json                 |   2 +-
+         mobile/app/lib/screens/v314_ui.dart                |  18 +--
+         mobile/app/lib/services/ota_update_service.dart    |   4 +-
+         mobile/app/pubspec.yaml                            |   2 +-
+         mobile/app/test/m18_guides_scroll_test.dart        |   2 +-
+         mobile/app/test/m3b_test.dart                      |   4 +-
+         .../app/test/previews/safety_b222_proof_test.dart  | 135 +++++++++++++++++++++
+REVIEW Added firmware lines touching Wi-Fi, TLS, tasks or OTA guards: 8 lines, read each one and confirm it cannot run while an OTA state owns the radio
+         firmware/TibiaPocket/crash_guard_device.h: #include <esp_ota_ops.h>
+         firmware/TibiaPocket/crash_guard_device.h: const esp_partition_t* run = esp_ota_get_running_partition();
+         firmware/TibiaPocket/crash_guard_device.h: const esp_partition_t* other = esp_ota_get_next_update_partition(NULL);
+         firmware/TibiaPocket/crash_guard_device.h: if (esp_ota_set_boot_partition(sCgPrev) == ESP_OK) {
+         firmware/TibiaPocket/crash_guard_device.h: const esp_partition_t* nb = esp_ota_get_boot_partition();
+         firmware/TibiaPocket/crash_guard_device.h: const esp_partition_t* run = esp_ota_get_running_partition();
+         firmware/TibiaPocket/crash_report_device.h: if (!sCrPending || gCrashSafe || wifiOtaActive() || wifiOtaBootBusy() || btTransferActive() || !token || !token[0]) return; // crash safety b222: never during BT either
+         firmware/TibiaPocket/pocket.cpp: if (uiHit(sx, sy, UI_SAFEC_UPDATE, 6)) { wifiOtaEnter(); g->mode = MODE_WIFI_OTA; return; }
+PASS   No added firmware lines erase flash or format storage
+PASS   Guard present: otaBusy gate in cloud_account.h
+PASS   Guard present: acctPrecheck refuses while OTA or cloud is busy
+PASS   Guard present: pending Cloud Sync trigger waits while otaBusy
+PASS   Guard present: wifiAcctStart refuses unless updater is off
+PASS   Guard present: wifiCloudStart refuses unless updater is off
+PASS   Guard present: updater-idle check for background work
+FAIL   Host save tests (test_save_store, test_sync_save): test_save_store did not build; test_save_store exit not 0; test_sync_save did not build; test_sync_save exit not 0; fail count missing or non-zero
+PASS   Device manifest version/build match firmware source: source 4.9.2 build 222, manifest 4.9.2 build 222
+PASS   Mobile manifest version/versionCode match pubspec: pubspec 2.9.2+42, manifest 2.9.2 code 42
+PASS   Mobile fw_parity matches Device version (lockstep): fw_parity 4.9.2, Device 4.9.2
+FAIL   Previous Device manifest readable: v4.9.1: HTTPError
+REVIEW Mobile versionCode vs previous release: could not read mobile-version.json from mobile-v2.9.1; compare by hand
+PASS   APK signed with the usual release key: cert sha256 a357be6b5617f0f2321c4af8d8b59e2dae6b5d438daab05131799eb2759208e5
+PASS   Beta PIN leak scan (assets, APK contents, manifests, notes): 9 files scanned
+PASS   Public notes and manifests: no beta PIN, no em dash, no analytics wording: 6 text files
+SUMMARY: 29 PASS, 3 FAIL, 2 REVIEW, 0 SKIP, 0 BLOCKED
+REVIEW items need a person to read them and write down the decision before publishing.

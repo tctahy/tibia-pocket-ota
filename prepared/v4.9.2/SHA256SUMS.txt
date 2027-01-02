@@ -1,0 +1,2 @@
+f7ff0fa52844d004258ded767f965ccbabdb45cc9facc6f983d1c17d5692e82e  TibiaPocket.ino.bin
+0ec901f90eb00b8736077c6c37b8bb15dd323114c2506006efbd5d1475e0b796  TibiaPocketMobile-v2.9.2.apk
