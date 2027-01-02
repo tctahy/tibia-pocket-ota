@@ -1,14 +1,14 @@
 {
-  "fw_version": "4.9.1",
-  "fw_build": 221,
-  "fw_size": 2828240,
-  "fw_sha256": "bdcd24e5d2b9fb24642bf46c723bba3e3e24e052bbcc44347f0fe97be25aef99",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.9.1/TibiaPocket.ino.bin",
+  "fw_version": "4.9.2",
+  "fw_build": 222,
+  "fw_size": 2835552,
+  "fw_sha256": "f7ff0fa52844d004258ded767f965ccbabdb45cc9facc6f983d1c17d5692e82e",
+  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.9.2/TibiaPocket.ino.bin",
   "sprites_version": "21",
   "sprites_build": 21,
   "sprites_size": 120357126,
   "sprites_sha256": "c317bb79ea00f644bcaab149e1038e6c76650716f49c658c1e12db34442c0d99",
   "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.9.0/sprites32.bin",
-  "notes": "Fixed surprise restarts, and Bluetooth save transfer is open: tap BLUETOOTH in Cloud Sync on the handheld and the phone to move your saves without Wi-Fi. Update the handheld and phone together.",
-  "published_at": "2027-01-01T23:43:52Z"
+  "notes": "If a new update keeps restarting, your handheld goes back to the last version and tells you. If it keeps restarting by itself, it opens Safe Mode. Connect to Wi-Fi and tap UPDATE to get the fix. Your heroes and progress are kept. Update the handheld and phone together.",
+  "published_at": "2027-01-02T03:10:14Z"
 }
