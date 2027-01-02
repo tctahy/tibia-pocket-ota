@@ -1,9 +1,9 @@
 {
  "fw_version": "4.10.0",
  "fw_build": 223,
- "fw_size": 2853664,
- "fw_sha256": "e082ef45a4fa749db2e1f0201619185043ac3467ff9c59393654150222b71951",
- "fw_url": "https://raw.githubusercontent.com/tctahy/tibia-pocket-ota/d01efe8c4051b9a2d2d537a6f27a5bd45c1d5715/TibiaPocket.ino.bin",
+ "fw_size": 2855424,
+ "fw_sha256": "9f5f97355b7e5c75ab0f3170eda9266ed77b985fd1d8d7eca5a0db8b8ce521d9",
+ "fw_url": "https://raw.githubusercontent.com/tctahy/tibia-pocket-ota/4bee191180774961012cd930a2d334ab9ed9bb7f/TibiaPocket.ino.bin",
  "sprites_version": "21",
  "sprites_build": 21,
  "sprites_size": 120357126,
