@@ -1,14 +1,14 @@
 {
-  "fw_version": "4.9.1",
-  "fw_build": 221,
-  "fw_size": 2828240,
-  "fw_sha256": "bdcd24e5d2b9fb24642bf46c723bba3e3e24e052bbcc44347f0fe97be25aef99",
-  "fw_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.9.1/TibiaPocket.ino.bin",
-  "sprites_version": "21",
-  "sprites_build": 21,
-  "sprites_size": 120357126,
-  "sprites_sha256": "c317bb79ea00f644bcaab149e1038e6c76650716f49c658c1e12db34442c0d99",
-  "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.9.0/sprites32.bin",
-  "notes": "Fixed surprise restarts, and Bluetooth save transfer is open: tap BLUETOOTH in Cloud Sync on the handheld and the phone to move your saves without Wi-Fi. Update the handheld and phone together.",
-  "published_at": "2027-01-01T23:43:52Z"
+ "fw_version": "4.9.2",
+ "fw_build": 222,
+ "fw_size": 2835632,
+ "fw_sha256": "c8f39ecf09818e796677b4a6fa4c0348b0e3f11ec49e2104011beedcb9d3eca1",
+ "fw_url": "https://raw.githubusercontent.com/tctahy/tibia-pocket-ota/staging-b222-otatest/TibiaPocket.ino.bin",
+ "sprites_version": "21",
+ "sprites_build": 21,
+ "sprites_size": 120357126,
+ "sprites_sha256": "c317bb79ea00f644bcaab149e1038e6c76650716f49c658c1e12db34442c0d99",
+ "sprites_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/v4.9.0/sprites32.bin",
+ "notes": "STAGING TEST ONLY (spare handheld). Not a public release.",
+ "published_at": "STAGING"
 }
