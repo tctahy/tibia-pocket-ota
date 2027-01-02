@@ -1,8 +1,8 @@
 {
  "fw_version": "4.9.2",
  "fw_build": 222,
- "fw_size": 2835632,
- "fw_sha256": "c8f39ecf09818e796677b4a6fa4c0348b0e3f11ec49e2104011beedcb9d3eca1",
+ "fw_size": 2835552,
+ "fw_sha256": "f7ff0fa52844d004258ded767f965ccbabdb45cc9facc6f983d1c17d5692e82e",
  "fw_url": "https://raw.githubusercontent.com/tctahy/tibia-pocket-ota/staging-b222-otatest/TibiaPocket.ino.bin",
  "sprites_version": "21",
  "sprites_build": 21,
