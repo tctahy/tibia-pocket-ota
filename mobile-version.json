@@ -1,12 +1,12 @@
 {
-  "version_code": 41,
-  "version_name": "2.9.1",
-  "version": "2.9.1",
-  "fw_parity": "4.9.1",
-  "fw_build": 221,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.9.1/TibiaPocketMobile-v2.9.1.apk",
-  "apk_sha256": "cabdc9d62357caddb25619301b986a116bb37a914a0c6714c0cb5c6b6d9aa500",
-  "apk_size": 188275532,
-  "notes": "Matches handheld v4.9.1 build 221. Bluetooth save transfer is open: tap BLUETOOTH in Cloud Sync on the phone and the handheld to move your saves. Update the handheld and phone together.",
-  "published_at": "2027-01-01T23:43:52Z"
+  "version_code": 42,
+  "version_name": "2.9.2",
+  "version": "2.9.2",
+  "fw_parity": "4.9.2",
+  "fw_build": 222,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.9.2/TibiaPocketMobile-v2.9.2.apk",
+  "apk_sha256": "0ec901f90eb00b8736077c6c37b8bb15dd323114c2506006efbd5d1475e0b796",
+  "apk_size": 188210200,
+  "notes": "Matches handheld v4.9.2 build 222. If a new handheld update keeps restarting, the handheld goes back to the version you had and tells you. If the handheld keeps restarting by itself, it opens Safe Mode. Your heroes are safe. Update the handheld and the phone together.",
+  "published_at": "2027-01-02T03:10:14Z"
 }
