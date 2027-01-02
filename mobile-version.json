@@ -1,12 +1,12 @@
 {
-  "version_code": 42,
-  "version_name": "2.9.2",
-  "version": "2.9.2",
-  "fw_parity": "4.9.2",
-  "fw_build": 222,
-  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.9.2/TibiaPocketMobile-v2.9.2.apk",
-  "apk_sha256": "0ec901f90eb00b8736077c6c37b8bb15dd323114c2506006efbd5d1475e0b796",
-  "apk_size": 188210200,
-  "notes": "Matches handheld v4.9.2 build 222. If a new handheld update keeps restarting, the handheld goes back to the version you had and tells you. If the handheld keeps restarting by itself, it opens Safe Mode. Your heroes are safe. Update the handheld and the phone together.",
-  "published_at": "2027-01-02T03:10:14Z"
+  "version_code": 43,
+  "version_name": "2.10.0",
+  "version": "2.10.0",
+  "fw_parity": "4.10.0",
+  "fw_build": 223,
+  "apk_url": "https://github.com/tctahy/tibia-pocket-ota/releases/download/mobile-v2.10.0/TibiaPocketMobile-v2.10.0.apk",
+  "apk_sha256": "9c34fe46a53c34cc062c793d8f37e72da4c4f6c5352728b06adda3cced20a7bb",
+  "apk_size": 188769498,
+  "notes": "Matches handheld v4.10.0 build 223. Forge Token counter, safer shops, offline Bluetooth transfer, new NOTIFICATIONS options, and clearer Cloud Sync messages. Your heroes are safe. Update the handheld and the phone together.",
+  "published_at": "2027-01-02T05:15:52Z"
 }
